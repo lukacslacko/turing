@@ -1,3 +1,4 @@
+"""The belt's Geneva wheel with all outlines 0.1 mm too thin, exact, 0.1 and 0.14 mm too fat, 768 runs. Model: genevaphys.py. Peaks as in genevareal.py."""
 import sys,os; ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0,ROOT+'/sim'); sys.path.insert(0,ROOT+'/cad')
 import p_drive as dr, genevaphys as G, numpy as np
 from multiprocessing import Pool

@@ -102,22 +102,22 @@ Friction was set to 0.6 wherever that is the bad case. Scripts: `sim/loads.py`, 
 
 ## Tests on the final shapes
 
-Some of these tests ran just before the last small changes, which only added room.
-
 | Test | Script | Cases | Result |
 |---|---|---|---|
-| Random rules in the physics model, with random friction (0.2 to 0.65), speed (0.3 to 1.5 turns/s), errors and play | `sim/campaign.py` | 322 runs, 2,572 turns | no fault |
+| Random rules in the physics model, with random friction (0.2 to 0.65), speed (0.3 to 1.5 turns/s), errors and play | `sim/final.py` | 322 runs, 2,572 turns | no fault |
 | The four programs in the physics model, until the bell | `sim/fullprog.py` | 278 turns | all correct |
 | All parts against all others through full turns | `sim/sweep.py` | 270 positions, six kinds of turns | only the contacts that should be there |
 | Every key pair on every lever position, off their place | `sim/keys2d.py` | 3,024 strokes | no wrong match |
 | Tape drive with outlines ±0.1 mm | `sim/starphys.py` | 1,080 | no jam |
 | Belt wheel with outlines ±0.1 mm | `sim/genevareal.py`, `sim/genevafat.py` | 1,344 | no jam. At +0.14 mm it is the first part to fail |
-| Bars thrown into full tilt twice in every stroke | `sim/rollset.py` | 256 turns | no fault |
+| Bars thrown into full tilt twice in every stroke | `sim/rollset.py` | 192 runs, 1,535 turns | no fault |
 | Belt fed into the drum by hand | `sim/threadin.py` | 19 | the drum always takes it |
 | Does every part get to its place? | `cad/steps.py check` | 68 moves | all paths free |
 | Printed lines of the slicer against the design, above the first layer | `sim/gdist.py`, `sim/gcheck.py` | 18 plates | 99.9 % of all edges within 0.05 mm. Up to 0.3 mm in single spots where an edge moves inside one layer, and sharp tips come out rounder |
 
 A simulated crank cannot be stopped, so "no wrong result" would not be enough. The random tests also count every run in which a hand would have been stopped as a fault.
+
+All parts of the physics model are stiff, except the spring strips and the toothed ends of the test keys. At first these ends could give way along the belt but not sideways, and 2 of the 192 runs with tilted bars stopped. A printed tooth also gives way sideways, by about 0.5 mm per newton (`sim/keysoft.py`). With that in the model no run stopped, and all numbers in the table come from this version. The strain in the strips reaches 0.4 % in the random runs and 2.2 % in the worst run with tilted bars, where PLA begins to stay bent.
 
 What the tests cannot see: warped prints, weak layers, wet filament, wear, and the real friction of your filament.
 
@@ -137,7 +137,7 @@ Play was measured on the solids, plus 0.1 mm for the place of every printed part
 | Belt stops off the middle | 1.37 | 0.86 | 2.0 |
 
 - **Stroke** (`sim/short.py`): if the whole stroke sits 1.6 mm too high, everything works. At 1.7 there was one fault in 8 runs. From 1.8 on the gates hit the top end of their slots, and the crank would stop.
-- **Along the belt** (`sim/tilt.py`): a bar may stand up to 2.5 mm too late. If it stops more than 1.9 mm too early, a rule that fits can be missed. From 2.8 mm too late a wrong match is possible.
+- **Along the belt** (`sim/keydist.py`): a test key works up to 2.5 mm off its lever in both directions. This includes the play of the tape, up to 1 mm. If a bar stops more than 2.5 mm before the middle of a lever, a rule that fits can be skipped, or the crank stops. If it stops 2.9 mm or more behind the middle, a rule that does not fit can be carried out. In 72 of the random runs the keys stood up to 2.4 mm off.
 - **Sideways** (`sim/keys2d.py`): a wrong match needs more than 3.5 mm.
 
 ## What went wrong on the way
@@ -190,4 +190,4 @@ Start everything with that Python from the project folder:
 | `python web/pictures.py` | pictures and plate links of the page |
 
 - `cad/params.py` has the dimensions, `cad/p_*.py` the parts, `cad/machine.py` puts them together, `cad/kin.py` moves them, `cad/programs.py` has the four programs.
-- Every script in `sim/` says at the top what it tests. The results are in `sim/results/`: `core8` and `core9` are the random tests of the table above, lower numbers are earlier versions.
+- Every script in `sim/` says at the top what it tests. The results are in `sim/results/`: `core8` and `core9` are the random tests of the final shapes, lower numbers are earlier versions. Random numbers have fixed seeds, so on the same computer a test gives the same result every time.

@@ -1,4 +1,5 @@
-"""Whole-machine collision and clearance sweep with the real part solids."""
+"""Whole-machine collision and clearance sweep with the real part solids. sweep.py static  |  sweep.py move <crank step in degrees> <kinds of turns> <gap in mm>
+Published: sweep.py move 8 right,left,stay,right2,miss,miss2 .3"""
 import sys,time,os; ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0,ROOT+'/cad')
 import numpy as np
 from multiprocessing import Pool

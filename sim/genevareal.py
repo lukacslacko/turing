@@ -1,3 +1,5 @@
+"""The belt's Geneva wheel with the friction and the weight of the real belt, 576 runs with different friction, speed and play. Model: genevaphys.py.
+Peaks are the highest torque over 2 ms in N mm, and the crank angle. The two jams that genevafat.py finds at +0.14 mm go above 45,000. Short knocks stay below 6,000, and below 2,100 when averaged over 5 degrees of crank."""
 import sys,os; ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0,ROOT+'/sim'); sys.path.insert(0,ROOT+'/cad')
 from genevaphys import *
 # friction that holds the belt: brake washers 2 x 56 mu + weight in the bearings (12 N x 10 mm x mu) + links sliding in the groove (5 N x 26 mm x mu); weight that can push: 41 N mm at most (four loaded bars against four empty ones)

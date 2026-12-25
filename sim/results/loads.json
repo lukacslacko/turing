@@ -201,7 +201,7 @@
   "worst": 1.2890373300414586,
   "usual": 0.6688939934747535,
   "allow": 2.5,
-  "why": "tilt.py: right up to +2.5 (from 2.8 on a wrong match) and down to -1.9 (beyond that a match is only missed and comes round again)"
+  "why": "keydist.py: no fault up to 2.5 in both directions. Further off, too early: a rule that fits can be skipped, or the crank stops. Too late: from 2.9 on a wrong match is possible"
  },
  "budget bar to lever along the belt, tape cell": {
   "rows": [
@@ -237,7 +237,7 @@
   "worst": 2.3567782154581254,
   "usual": 0.97505509337414,
   "allow": 2.5,
-  "why": "tilt.py: right up to +2.5 (from 2.8 on a wrong match) and down to -1.9 (beyond that a match is only missed and comes round again)"
+  "why": "keydist.py: no fault up to 2.5 in both directions. Further off, too early: a rule that fits can be skipped, or the crank stops. Too late: from 2.9 on a wrong match is possible"
  },
  "budget stroke too short, power side": {
   "rows": [

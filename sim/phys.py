@@ -64,7 +64,7 @@ def detent(th,k=KS,pre=PRELOAD,soft=.12):
     F=k*(f+pre); return -F*df*R2*np.tanh(d/soft),F
 # ------------------------------------------------------------------ model
 class Core:
-    def __init__(s,mu=.45,rps=1.,dy=0.,dx=0.,dt=.05,ntape=16,head0=6,seed=0,play=1.,kstrip=1.,s_off=0.,gate_fric=.35,ballast=0.,kdet=1.,ltilt=0.,tplay=.84,rods=True,pinmu=.56,skirt=None,leg=None,tch=None):
+    def __init__(s,mu=.45,rps=1.,dy=0.,dx=0.,dt=.05,ntape=16,head0=6,seed=0,play=1.,kstrip=1.,s_off=0.,gate_fric=.35,ballast=0.,kdet=1.,ltilt=0.,tplay=.84,rods=True,pinmu=.56,skirt=None,leg=None,tch=None,stiff=False):
         s.tch=globals().get('TIP',(0.,0.)) if tch is None else tch; SK=globals().get('SKIRT',0.) if skirt is None else skirt; LEG_=LEG if leg is None else leg; s.mu,s.rps,s.dt,s.n=mu,rps,dt,ntape; s.rng=np.random.default_rng(seed); s.dy=dy; s.kdet=kdet; s.s_off=s_off; s.tplay=tplay; X=XML(); s.head0=head0; s.play=play; g='friction="%.3f 0.005 0.0001"'%mu
         A=lambda k,extra='': '%s %s %s'%(cls(k),g,extra)
         w=[]; dxl=dx
@@ -90,13 +90,16 @@ class Core:
             for t in(-1,0,1):
                 k=mov(ce.write_key(t).intersection(rect(-60,-80,60,0)),LANE[ln],zb); b.append(X.area(k,'xz',-7.5,-1.5,A('wkey','name="%s"')).replace('"%s"','"w_%s_%d_@"'%(ln,t)))
         th_z=-KEY_T+1.5; pz=zb+th_z+.85*28.4; Kth=2.25*E_PLA*(2*(STRIP[1]-STRIP[0])*STRIP_T**3/12)/28.4*kstrip; tb=tan(radians(BEV)); s.pz=pz
+        wS,xS=STRIP[1]-STRIP[0],sum(STRIP)/2; KX=2*12*E_PLA*(STRIP_T*wS**3/12)/28.4**3*kstrip                                           # the toothed block also gives way sideways: both strips bend in x,
+        KZ=(2*12*E_PLA*(wS*STRIP_T**3/12)/28.4**3*xS**2+2*E_PLA/2.7*wS*STRIP_T**3/3*(1-.63*STRIP_T/wS)/28.4)*kstrip; s.stiff=stiff                 # and it turns about the vertical axis. Together 0.44 mm per N at the end of a tooth, the real part gives way a little more (sim/keysoft.py: 0.52). stiff=True: neither, as in the first tests
         for ln in('S1','S2','T'):
             x=LANE[ln]; b.append(box(x-9,x+9,TEST_Y[0],TEST_Y[1],zb-KEY_T+ce.BLOCK_H+COLGAP,zb,A('column')))
             q=box(x-9.6,x+9.6,TEST_Y[0],TEST_Y[1],zb-KEY_T,zb-KEY_T+ce.BLOCK_H,A('block'))
             for p in(-1,0,1):
                 xc=x+p*ce.TX; y0,y1=TOOTH_Y,NOSE_Y+1.3; z0=zb-KEY_T; cy,cx=s.tch; pts=[(xc+sg*(TOOTH_W/2-(cx if y<y0+.01 else 0.)),y,z) for sg in(-1,1) for y,z in((TEST_Y[0],z0),(y0,z0),(y0,z0+TOOTH_T),(y0+cy,z0),(y0+cy,z0+TOOTH_T+cy*tb),(y1,z0+TOOTH_T+(y1-y0)*tb),(TEST_Y[0],z0+TOOTH_T+(y1-y0)*tb))]       # tip pointed in plan (cy long, cx per side)
                 q+=X.pts(pts,A('tooth','name="t_%s_%d"'%(ln,p)))
-            b.append('<body name="F_%s">%s<joint name="F_%s" type="hinge" axis="1 0 0" pos="%.3f %.3f %.3f" stiffness="%.4f" damping="%.4f"/>%s</body>'%(ln,inert(1.3,(x,TEST_Y[1]-2.,zb-31),(60,60,60)),ln,x,TEST_Y[1]-.5,pz,Kth,Kth*.02,q))
+            b.append('<body name="F_%s">%s%s<joint name="F_%s" type="hinge" axis="1 0 0" pos="%.3f %.3f %.3f" stiffness="%.4f" damping="%.4f"/>%s</body>'%(ln,inert(1.3,(x,TEST_Y[1]-2.,zb-31),(60,60,60)),
+                '' if stiff else '<joint name="FX_%s" type="slide" axis="1 0 0" stiffness="%.4f" damping="%.4f"/><joint name="FZ_%s" type="hinge" axis="0 0 1" pos="%.3f %.3f 0" stiffness="%.4f" damping="%.4f"/>'%(ln,KX,KX*.02,ln,x,TEST_Y[1]-.5,KZ,KZ*.02),ln,x,TEST_Y[1]-.5,pz,Kth,Kth*.02,q))
         w.append('<body name="B">%s</body>'%''.join(b))
         # levers
         ap=ce.lever_arm().intersection(rect(-20,12,20,60)); nz=ce.nose(9.); s.levers=[]
@@ -138,7 +141,7 @@ class Core:
         for k,c in zip(('S1','S2'),st): s.d.qpos[s.adr[k][0]]=radians(TH*V[c])
         for i,c in enumerate(tape): s.d.qpos[s.adr['T%d'%(at-i)][0]]=radians(TH*V[c])      # reading direction = towards -y (right hand side for the person at the crank)
     def rule(s,r):
-        """switch on the keys of a rule (None = blank bar)"""
+        """switch on the keys of a rule (None = blank bar). Only teeth and write keys are switched: the frame of a test key stays in every lane, also where a real bar has no key. That makes the tests a little harder than reality"""
         V={'0':-1,'_':0,'1':1,'L':-1,'R':1}; on=set()
         if r:
             for ln,v in zip(('S1','S2','T'),r[:3]):
@@ -150,7 +153,8 @@ class Core:
             if n[:2] in('t_','w_'):
                 k='_'.join(n.split('_')[:3]); a=k in on; s.m.geom_contype[i]=s.con[0][i] if a else 0; s.m.geom_conaffinity[i]=s.con[1][i] if a else 0
         dv=s.adr['B'][0]; o=s.rng.uniform(-1,1,3)*s.play*np.array([.4,.25,.2]); s.d.qpos[dv:dv+7]=[o[0],s.dy+o[1],s.s_off+o[2],1,0,0,0]; s.d.qvel[s.adr['B'][1]:s.adr['B'][1]+6]=0
-        for ln in('S1','S2','T'): s.d.qpos[s.adr['F_'+ln][0]]=0; s.d.qvel[s.adr['F_'+ln][1]]=0
+        for k in s.adr:
+            if k[0]=='F': s.d.qpos[s.adr[k][0]]=0; s.d.qvel[s.adr[k][1]]=0
     def drive(s):
         m,d=s.m,s.d; w=360*s.rps/1000.; f=s.phi; S0=float(cams.slider(f)); S1=float(cams.slider(f+.05)); a=s.adr['S']; d.qpos[a[0]]=-S0+s.s_off; d.qvel[a[1]]=-(S1-S0)/.05*w; s.ds=(S1-S0)/radians(.05)
         for k,sg in(('D1',-1),('D2',1)): a=s.adr[k]; d.qpos[a[0]]=sg*radians(f+360*s.turn); d.qvel[a[1]]=sg*radians(w)

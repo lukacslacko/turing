@@ -1,4 +1,4 @@
-poses 1 time 14 s
+poses 1 time 17 s
 OVERLAPS 62
   spring_washer      spring_washer      max 76.20 mm3 at ('right', 0.0, 'DR', 'DR'), 2 poses ['right']
   #gate_weight_5     gate_far           max 2.51 mm3 at ('right', 0.0, 'gate', 'gate'), 2 poses ['right']

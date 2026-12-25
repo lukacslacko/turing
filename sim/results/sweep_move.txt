@@ -1,9 +1,9 @@
-poses 135 time 52 s
+poses 270 time 83 s
 OVERLAPS 4
-  link_I             sprocket_I         max 4.73 mm3 at ('left', np.float64(288.0), 'DR', 'L6'), 678 poses ['left', 'right', 'stay']
-  link_O             sprocket_O         max 4.68 mm3 at ('right', np.float64(288.0), 'DR', 'L7'), 624 poses ['left', 'right', 'stay']
-  link_I             link_O             max 0.21 mm3 at ('right', np.float64(0.0), 'L0', 'L1'), 1890 poses ['left', 'right', 'stay']
-  recentre_arm       recentre_disc      max 0.09 mm3 at ('left', np.float64(0.0), 'D1', 'M'), 5 poses ['left', 'right']
+  link_I             sprocket_I         max 4.73 mm3 at ('left', np.float64(288.0), 'DR', 'L6'), 1302 poses ['left', 'miss', 'miss2', 'right', 'right2', 'stay']
+  link_O             sprocket_O         max 4.68 mm3 at ('right', np.float64(288.0), 'DR', 'L7'), 1302 poses ['left', 'miss', 'miss2', 'right', 'right2', 'stay']
+  link_I             link_O             max 0.21 mm3 at ('right', np.float64(0.0), 'L0', 'L1'), 3780 poses ['left', 'miss', 'miss2', 'right', 'right2', 'stay']
+  recentre_arm       recentre_disc      max 0.09 mm3 at ('left', np.float64(0.0), 'D1', 'M'), 10 poses ['left', 'miss', 'miss2', 'right']
 SMALLEST GAPS
   bushing_thin       side_plate_power   0.000 ('right', np.float64(0.0))
   drum_washer        side_plate_power   0.000 ('right', np.float64(0.0))
@@ -27,8 +27,9 @@ SMALLEST GAPS
   deck               tape_segment       0.050 ('right', np.float64(0.0))
   slider             slider_roller      0.050 ('right', np.float64(0.0))
   crank_roller       slider             0.050 ('right', np.float64(0.0))
-  lever              test_1             0.071 ('left', np.float64(184.0))
+  lever              test_1             0.050 ('miss', np.float64(32.0))
   lever              test_01            0.071 ('stay', np.float64(184.0))
+  lever              test_0_            0.087 ('miss2', np.float64(32.0))
   cam_disc           crank_washer       0.100 ('right', np.float64(0.0))
   geneva_driver      spacer_1.2         0.100 ('right', np.float64(0.0))
   geneva_wheel       spacer_1.2         0.100 ('right', np.float64(272.0))
@@ -37,7 +38,7 @@ SMALLEST GAPS
   bar                link_O             0.150 ('right', np.float64(0.0))
   lever              test_0             0.159 ('right', np.float64(192.0))
   lever              test__             0.159 ('right', np.float64(192.0))
-  lever              test_0_            0.159 ('stay', np.float64(192.0))
+  lever              test__1            0.159 ('right2', np.float64(192.0))
   eq_pinion_power    gate_power         0.160 ('right', np.float64(96.0))
   eq_pinion_far      gate_far           0.160 ('right', np.float64(96.0))
   #idler_core        side_plate_power   0.170 ('right', np.float64(248.0))
@@ -82,3 +83,4 @@ SMALLEST GAPS
   carrier_D2         star               0.256 ('right', np.float64(96.0))
   geneva_driver      geneva_wheel       0.290 ('right', np.float64(344.0))
   #crank_core        crank_washer       0.297 ('right', np.float64(0.0))
+nice -n 5 $S/fresh/venv/bin/python sim/sweep.py move 8  .3  756.91s user 58.93s system 928% cpu 1:27.87 total

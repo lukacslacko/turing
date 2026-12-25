@@ -20,14 +20,20 @@ def rand_rule(rng,st,sym,want):
         r=[P[rng.integers(7)] for _ in range(3)]+[(S+'.')[rng.integers(4)] for _ in range(3)]+['LR.'[rng.integers(3)]]
         if matches(r,st,sym)==want and (want or r[:3]!=['.','.','.']): return tuple(r)
     return None
+def key_dist(c):
+    """how far the test keys stand from their levers along the belt, mm, measured at the ends of the teeth (+ = the bar stopped too late); the tape's own error counts too.
+    All three lanes, because the model has the frame of a test key in every lane"""
+    e=c.q('tape'); e-=20*round(e/20); o={}
+    for ln in('S1','S2','T'): b=mj.mj_name2id(c.m,mj.mjtObj.mjOBJ_BODY,'F_'+ln); p=c.d.xpos[b]+c.d.xmat[b].reshape(3,3)@np.array([LANE[ln],TOOTH_Y,ZU-KEY_T]); o[ln]=round(float(p[1])-TOOTH_Y-(e if ln=='T' else 0),2)
+    return o
 def run(a):
-    """a: dict(prog, turns, and any Core arguments)"""
-    a=dict(a); prog=a.pop('prog'); rk=a.pop('rollkick',0.); turns=a.pop('turns'); init=a.pop('init',('0_','1011')); seed=a.get('seed',0); tag=dict(a); t0=time.time()
+    """a: dict(prog, turns, and any Core arguments). dist=True adds a list of all strokes: rule fits?, distances just before the teeth reach the levers, lanes that must block, gate depth"""
+    a=dict(a); dist=a.pop('dist',False); DS=[]; prog=a.pop('prog'); rk=a.pop('rollkick',0.); turns=a.pop('turns'); init=a.pop('init',('0_','1011')); seed=a.get('seed',0); tag=dict(a); t0=time.time()
     c=Core(**a); rng=np.random.default_rng(1000+seed)
     if prog=='rand':
         tp=''.join('0_1'[i] for i in rng.integers(0,3,c.n)); st=''.join('0_1'[i] for i in rng.integers(0,3,2)); c.set_symbols(st,tp,c.n-1)
     else: st,tp=init; c.set_symbols(st,tp)
-    L_=Logic(st,c.tape(),c.pos()); bad=[]; stat=dict(Fpush=0,Flift=0,torque=0,dist=0,missd=[],resid=0,lagmax=0,flexmax=0,move=[],hook=0,Tdrum=0,Fd=0,roll=0,ta=0); ta=0.; f6=np.zeros(6); CT_=c.m.geom_contype
+    L_=Logic(st,c.tape(),c.pos()); bad=[]; stat=dict(Fpush=0,Flift=0,torque=0,dist=0,missd=[],resid=0,lagmax=0,flexmax=0,move=[],hook=0,Tdrum=0,Fd=0,roll=0,ta=0,side=0,bend=0); ta=0.; f6=np.zeros(6); CT_=c.m.geom_contype
     nxt=lambda k: (rand_rule(rng,L_.st,L_.tape[L_.pos],rng.random()<.6) if prog=='rand' else dict(inc=INC,bb=BB)[prog][k%len(dict(inc=INC,bb=BB)[prog])])
     fs=td=0.                                                          # forces averaged over 2 ms (single steps contain meaningless contact spikes)
     r=nxt(0); c.rule(r); near=[c.levers.index(k) for k in('S1','S2','M')]
@@ -39,8 +45,10 @@ def run(a):
             if r[5]!='.': wr.add(hd)
         wr.add(c.levers.index('M')); keep=np.array([i for i in range(len(c.levers)) if i not in wr]); sw=False
         i=-1; kd=[float(x) for x in 20.+12.*np.random.default_rng(seed*100+k).random(2)]; ks=np.random.default_rng(seed*100+k+50).choice([-1,1])
+        of=None; bl=[ln for ln,v,s_ in zip(('S1','S2','T'),r[:3],(L_.st[0],L_.st[1],L_.tape[L_.pos])) if v!='.' and s_ not in v] if r else []
         while c.turn==k:
             i+=1; c.step()
+            if dist and r and of is None and c.phi<122 and -c.q('GP')>2.6: of=key_dist(c)
             if rk and kd and m and c.phi<120 and -c.q('GP')>min(kd): kd.remove(min(kd)); c.d.qvel[c.adr['B'][1]+3]+=ks*rk; c.d.qvel[c.adr['B'][1]+1]+=ks*rk*ZH          # test: throw the bar into a roll about its own axis, twice per stroke
             f=c.d.qfrc_constraint; ph=c.phi; al=c.dt/2.; fs+=al*(f[c.adr['S'][1]]-fs); td+=al*(abs(f[c.adr['D1'][1]])+abs(f[c.adr['D2'][1]])-td); Fs=fs
             if ph>3 and c.turn==k:
@@ -56,11 +64,14 @@ def run(a):
                     if CT_[q_.geom1]+CT_[q_.geom2]==9: mj.mj_contactForce(c.m,c.d,j_,f6); F_+=abs(f6[0])                # test tooth against the arm of a lever: must not happen
                 ta+=.2*(F_-ta); stat['ta']=max(stat['ta'],ta)
                 e=np.abs(c.d.qpos[c.Lq][keep]-th0[keep]).max()*L; stat['dist']=max(stat['dist'],float(e)); stat['flexmax']=max(stat['flexmax'],*[abs(c.q('F_'+k_))*24 for k_ in('S1','S2','T')])
+                if not c.stiff:                                              # test teeth pushed sideways: mm at the end of the tooth, and strain of the strips in %
+                    for k_ in('S1','S2','T'): x_,z_=c.q('FX_'+k_),c.q('FZ_'+k_); stat['side']=max(stat['side'],abs(x_)+abs(z_)*(TEST_Y[1]-.5-TOOTH_Y)); stat['bend']=max(stat['bend'],300*(STRIP_T*abs(z_)*sum(STRIP)/2+(STRIP[1]-STRIP[0])*abs(x_))/28.4**2)
             if not sw and ph>=cams.T['belt']:
                 sw=True; exp=L_.step(r) if r else False; r2=nxt(k+1); c.rule(r2)
                 if exp!=m: bad.append((k,'internal'))
                 if exp and dmax<DIP-1.5 or not exp and dmax>D_OUT and r is not None: bad.append((k,'gate depth %.1f'%dmax,'match' if exp else 'miss',r))
                 if not exp and r: stat['missd'].append(round(dmax,2))
+        if of: DS.append((bool(m),of,bl,round(dmax,2)))
         r_old,r=r,r2
         if r_old and m and r_old[6]!='.': stat['move'].append(round(c.q('tape')-t_y0,2))
         got=(c.read('S1')+c.read('S2'),c.tape(),c.pos()); want=(''.join(L_.st),''.join(L_.tape),L_.pos)
@@ -70,7 +81,7 @@ def run(a):
     if stat['Fpush']>60 or stat['Flift']<-60: bad.append(('blocked','the crank would stop here',round(stat['Fpush']),round(stat['Flift'])))      # the simulated crank pushes through anything, a hand does not
     if stat['Tdrum']>1500: bad.append(('blocked','the tape mover jams',round(stat['Tdrum'])))
     md=stat.pop('missd'); mvs=stat.pop('move')
-    return tag,prog,k+1,bad,{q:round(float(v),2) for q,v in stat.items()},(min(md),max(md)) if md else None,(min(map(abs,mvs)),max(map(abs,mvs))) if mvs else None,c.tape(),c.read('S1')+c.read('S2'),round(time.time()-t0,1)
+    return tag,prog,k+1,bad,{q:round(float(v),2) for q,v in stat.items()},(min(md),max(md)) if md else None,(min(map(abs,mvs)),max(map(abs,mvs))) if mvs else None,c.tape(),c.read('S1')+c.read('S2'),round(time.time()-t0,1),*([DS] if dist else [])
 def show(R):
     nb=0
     for r in R: nb+=bool(r[3]); print(r[1],{k:v for k,v in r[0].items()},'turns',r[2],'BAD' if r[3] else 'ok',r[4],'miss',r[5],'move',r[6],'%ss'%r[9]); [print('     ',b) for b in r[3][:3]]

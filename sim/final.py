@@ -1,4 +1,5 @@
-"""Final test of the core: random rules with every tolerance drawn at random, plus whole programs. Result goes to results/core.json
+"""Final test of the core: random rules with every tolerance drawn at random, plus whole programs. Results go to sim/results/<out name>.json.
+Published: final.py 900 72 core8 and final.py 1000 250 core9, together 25 minutes on ten processor cores. The numbers are the same every time.
 final.py <first seed> <runs> <out name>  |  final.py prog"""
 import sys,json,os; ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0,ROOT+'/sim')
 from campaign import *

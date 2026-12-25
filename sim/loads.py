@@ -122,7 +122,7 @@ g=lambda k: float(pl[k])
 budget('key sideways to its lever',[('bar along its length',g('bar along its length')),('key in its dovetail',max(g('test key sideways in its dovetail'),g('write key sideways in its dovetail'))),('lever on its rod',g('lever on its 4 mm rod')),('deck between the plates',g('deck between the plates (x)')),('printed positions of 3 parts',3*PR)],1.3,'keys2d.py: 567 cases without a fault at 1.3; a wrong match needs more than 3.5')
 BELT=[('belt stop in the simulation',.45),('Geneva wheel while locked',g('  = belt movement')),('deck in the plates',g('deck in the plates (y)'))]          # to the side that matters (+); to the other side the belt stops up to .73 off. The bar's play between the link legs and a leaning link are already part of the test behind the limit
 TAPE=[('star while locked',g('  = tape movement by the star')),('square sleeve',g('  = tape movement by the sleeve')),('rack',g('tape rack on its gear'))]
-WHY='tilt.py: right up to +2.5 (from 2.8 on a wrong match) and down to -1.9 (beyond that a match is only missed and comes round again)'
+WHY='keydist.py: no fault up to 2.5 in both directions. Further off, too early: a rule that fits can be skipped, or the crank stops. Too late: from 2.9 on a wrong match is possible'
 budget('bar to lever along the belt, state cells',BELT+[('printed positions of 3 parts',3*PR)],2.5,WHY)
 budget('bar to lever along the belt, tape cell',BELT+TAPE+[('printed positions of 4 parts',4*PR)],2.5,WHY)
 LOSS=[('cam roller',g('cam roller in its groove')),          # the bar's play in the gate channel is already part of the test behind the limit
