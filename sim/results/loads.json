@@ -1,0 +1,358 @@
+{
+ "gate, pulled at the hook lug (25 mm beside its rods)": {
+  "value": "3.2 N per roller",
+  "limit": "-",
+  "ok": true,
+  "note": "rods 156.5 mm apart"
+ },
+ "  friction / driving force, rollers turning": {
+  "value": "0.51",
+  "limit": "1.0 (locks)",
+  "ok": true,
+  "note": ""
+ },
+ "  the same if a roller sticks": {
+  "value": "0.19",
+  "limit": "1.0 (locks)",
+  "ok": true,
+  "note": ""
+ },
+ "slider: steepest push of the cam": {
+  "value": "49.8 deg",
+  "limit": "< 60 deg",
+  "ok": true,
+  "note": "side force 1.18 x the driving force"
+ },
+ "  the same if both rollers stick": {
+  "value": "0.71",
+  "limit": "1.0 (locks)",
+  "ok": true,
+  "note": ""
+ },
+ "bar: all of the push at the last lane": {
+  "value": "18 / 2 N at the two gates",
+  "limit": "-",
+  "ok": true,
+  "note": "both gates are tied together by the equaliser shaft"
+ },
+ "equaliser shaft carries": {
+  "value": "119 N mm",
+  "limit": "hex 14 mm: > 5000",
+  "ok": true,
+  "note": "gear backlash .2 mm + twist = one gate lags < .5 mm"
+ },
+ "tape: gear pushes in the middle of a 320 mm long tape": {
+  "value": "offset 0.0 mm",
+  "limit": "L/(2 mu) = 267 mm",
+  "ok": true,
+  "note": "cannot go askew like a drawer"
+ },
+ "star on its rod: guided length / arm": {
+  "value": "60 / 15 mm",
+  "limit": "-",
+  "ok": true,
+  "note": ""
+ },
+ "lever knocked over by the moving tape at 1.0 turns/s": {
+  "value": "0.01 N at the tip",
+  "limit": "click holds 0.69 N",
+  "ok": true,
+  "note": "peak 2.7 m/s2"
+ },
+ "lever knocked over by the moving tape at 1.5 turns/s": {
+  "value": "0.01 N at the tip",
+  "limit": "click holds 0.69 N",
+  "ok": true,
+  "note": "peak 6.1 m/s2"
+ },
+ "lever falling over when the tape is tipped 90 deg": {
+  "value": "0.02 N",
+  "limit": "click holds 0.69 N",
+  "ok": true,
+  "note": ""
+ },
+ "key falling out of an upside down bar": {
+  "value": "0.03 N",
+  "limit": "snap bump 3 to 6 N",
+  "ok": true,
+  "note": "keys weigh 3.7 and 3.5 g"
+ },
+ "key pulled when it goes up past a moved lever": {
+  "value": "< 1 N",
+  "limit": "snap bump 3 to 6 N",
+  "ok": true,
+  "note": "dovetail itself carries it, the bump only stops sliding"
+ },
+ "wedges (taper 1:12) hold themselves": {
+  "value": "from friction .04",
+  "limit": "PLA on PLA .35 to .6",
+  "ok": true,
+  "note": "a lost wedge is seen at once, 4 spare ones are printed"
+ },
+ "chain pins, bar studs": {
+  "value": "inside the wall groove",
+  "limit": "-",
+  "ok": true,
+  "note": "cannot come out except at the chute on the top right"
+ },
+ "crank turning backwards": {
+  "value": "stops within 9.5 deg",
+  "limit": "-",
+  "ok": true,
+  "note": "catch on gear 2, 4.7 N m"
+ },
+ "belt turning by its own weight": {
+  "value": "< 41 N mm",
+  "limit": "Geneva wheel is locked",
+  "ok": true,
+  "note": "39 g per bar with 5 keys"
+ },
+ "crank arm 62 mm, worst moment of the turn": {
+  "value": "21 N at the hand",
+  "limit": "< 25 N",
+  "ok": true,
+  "note": "belt and gate peaks added, though they never fall together"
+ },
+ "gear teeth, 1.1 N m, all on one tooth, x 3": {
+  "value": "14.1 MPa",
+  "limit": "25 MPa",
+  "ok": true,
+  "note": "factor 3 for shocks included, PLA stands 45 to 50 in the layers"
+ },
+ "8 mm shaft in a bushing, 60 N": {
+  "value": "0.33 MPa x speed 0.094 m/s",
+  "limit": "PV < .1",
+  "ok": true,
+  "note": ""
+ },
+ "play": {
+  "bar along its length": 0.40009765625000004,
+  "bar in the gate channel, belt direction": 3.0,
+  "bar in the gate channel, up and down": 0.30009765624999996,
+  "test key sideways in its dovetail": 0.12109375,
+  "write key sideways in its dovetail": 0.12099609374999999,
+  "test key up and down": 0.1943359375,
+  "write key up and down": 0.21279296875000003,
+  "lever on its 4 mm rod": 0.17685546875000002,
+  "gate on its guide rollers, belt direction": 0.47333984375,
+  "cam roller in its groove": 0.38359375,
+  "gate rack on its pinion": 0.18115234375000003,
+  "chain pin in the wall groove": 0.3999999999999999,
+  "Geneva wheel while locked, deg": 0.7431640625,
+  "  = belt movement": 0.33893967379145856,
+  "star while locked, deg": 0.5666015625,
+  "  = tape movement by the star": 0.12591145833333334,
+  "tape gear on its square sleeve, deg": 2.6935546875,
+  "  = tape movement by the sleeve": 0.5985677083333334,
+  "tape rack on its gear": 0.24326171875000002,
+  "tape sideways in its channel": 0.35009765625,
+  "tape up and down": 0.22041015625000002,
+  "deck between the plates (x)": 0.20009765625,
+  "deck in the plates (y)": 0.20009765625,
+  "deck in the plates (z)": 0.17509765625
+ },
+ "budget key sideways to its lever": {
+  "rows": [
+   [
+    "bar along its length",
+    0.40009765625000004
+   ],
+   [
+    "key in its dovetail",
+    0.12109375
+   ],
+   [
+    "lever on its rod",
+    0.17685546875000002
+   ],
+   [
+    "deck between the plates",
+    0.20009765625
+   ],
+   [
+    "printed positions of 3 parts",
+    0.30000000000000004
+   ]
+  ],
+  "worst": 1.19814453125,
+  "usual": 0.579705752679177,
+  "allow": 1.3,
+  "why": "keys2d.py: 567 cases without a fault at 1.3; a wrong match needs more than 3.5"
+ },
+ "budget bar to lever along the belt, state cells": {
+  "rows": [
+   [
+    "belt stop in the simulation",
+    0.45
+   ],
+   [
+    "Geneva wheel while locked",
+    0.33893967379145856
+   ],
+   [
+    "deck in the plates",
+    0.20009765625
+   ],
+   [
+    "printed positions of 3 parts",
+    0.30000000000000004
+   ]
+  ],
+  "worst": 1.2890373300414586,
+  "usual": 0.6688939934747535,
+  "allow": 2.5,
+  "why": "tilt.py: right up to +2.5 (from 2.8 on a wrong match) and down to -1.9 (beyond that a match is only missed and comes round again)"
+ },
+ "budget bar to lever along the belt, tape cell": {
+  "rows": [
+   [
+    "belt stop in the simulation",
+    0.45
+   ],
+   [
+    "Geneva wheel while locked",
+    0.33893967379145856
+   ],
+   [
+    "deck in the plates",
+    0.20009765625
+   ],
+   [
+    "star while locked",
+    0.12591145833333334
+   ],
+   [
+    "square sleeve",
+    0.5985677083333334
+   ],
+   [
+    "rack",
+    0.24326171875000002
+   ],
+   [
+    "printed positions of 4 parts",
+    0.4
+   ]
+  ],
+  "worst": 2.3567782154581254,
+  "usual": 0.97505509337414,
+  "allow": 2.5,
+  "why": "tilt.py: right up to +2.5 (from 2.8 on a wrong match) and down to -1.9 (beyond that a match is only missed and comes round again)"
+ },
+ "budget stroke too short, power side": {
+  "rows": [
+   [
+    "cam roller",
+    0.38359375
+   ],
+   [
+    "key in its dovetail",
+    0.21279296875000003
+   ],
+   [
+    "bar bends at 5 N",
+    0.11
+   ],
+   [
+    "printed positions of 4 parts",
+    0.4
+   ]
+  ],
+  "worst": 1.10638671875,
+  "usual": 0.603759068328171,
+  "allow": 1.6,
+  "why": "short.py: every lever clicks in, even 1.2 mm off sideways at friction .6"
+ },
+ "budget stroke too short, far side": {
+  "rows": [
+   [
+    "cam roller",
+    0.38359375
+   ],
+   [
+    "key in its dovetail",
+    0.21279296875000003
+   ],
+   [
+    "bar bends at 5 N",
+    0.11
+   ],
+   [
+    "gate racks",
+    0.36230468750000006
+   ],
+   [
+    "printed positions of 5 parts",
+    0.5
+   ]
+  ],
+  "worst": 1.5686914062500001,
+  "usual": 0.7653689954348645,
+  "allow": 1.6,
+  "why": "short.py: every lever clicks in, even 1.2 mm off sideways at friction .6"
+ },
+ "budget stroke too deep": {
+  "rows": [
+   [
+    "printed positions of 5 parts",
+    0.5
+   ],
+   [
+    "gate racks",
+    0.36230468750000006
+   ]
+  ],
+  "worst": 0.8623046875,
+  "usual": 0.6174663444953682,
+  "allow": 1.3,
+  "why": "short.py: lever tips do not touch the ceiling of their slots"
+ },
+ "budget gate depth on a miss": {
+  "rows": [
+   [
+    "cam and hook do not matter: the gate rests on a lever",
+    0.0
+   ],
+   [
+    "bar in the channel",
+    0.6001953124999999
+   ],
+   [
+    "key in its dovetail",
+    0.1943359375
+   ],
+   [
+    "gate racks",
+    0.36230468750000006
+   ],
+   [
+    "printed positions of 4 parts",
+    0.4
+   ]
+  ],
+  "worst": 1.5568359374999998,
+  "usual": 0.8302201854541054,
+  "allow": 3.8999999999999995,
+  "why": "rests at 3.2 deep, hook reaches under the lug from 7.3"
+ },
+ "budget belt stops off the middle": {
+  "rows": [
+   [
+    "simulation, friction .2 to .6, up to 1 turn/s",
+    0.73
+   ],
+   [
+    "Geneva wheel while locked",
+    0.33893967379145856
+   ],
+   [
+    "printed positions of 3 parts",
+    0.30000000000000004
+   ]
+  ],
+  "worst": 1.3689396737914585,
+  "usual": 0.8589412683471788,
+  "allow": 2.0,
+  "why": "the gate channel catches a bar up to 2.0 off"
+ }
+}

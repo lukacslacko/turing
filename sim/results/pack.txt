@@ -1,0 +1,18 @@
+ 0 Fit test           any      15 parts,   96 g if solid, height 41: fit_chip x1, lever x1, link_I x1, link_O x2, fit_tie x1, test_1 x1, fit_tube x1, write_1 x1, fit_bar x1, bushing_plate x1, fit_cell x1, wedge x1, strip_1 x1, sleeve_6.8 x1
+ 1 Side plate power   cream     1 parts,  472 g if solid, height 9: side_plate_power x1
+ 2 Side plate far     cream     1 parts,  430 g if solid, height 9: side_plate_far x1
+ 3 Cream 1            cream    12 parts,  209 g if solid, height 12: outer_plate x1, lever x11
+ 4 Cream 2            cream     8 parts,  269 g if solid, height 41: deck x1, lever x7
+ 5 Cream 3            cream    24 parts,   54 g if solid, height 3: link_O x24
+ 6 Yellow 1           yellow   27 parts,  522 g if solid, height 14: tie_long x4, bar x13, tie_short x2, bowtie x8
+ 7 Yellow 2           yellow   25 parts,  369 g if solid, height 48: bar x11, slider x1, tie_short x3, bridge x1, fork x1, star x1, recentre_arm x1, bell_key x6
+ 8 Yellow 3           yellow    5 parts,  123 g if solid, height 38: geneva_driver x1, gear_D1 x1, gear_D2 x1, gear_crank x1, grip x1
+ 9 Blue 1             blue     19 parts,  330 g if solid, height 50: gate_power x1, gate_far x1, tape_segment x2, bell_stand x1, carrier_D2 x1, carrier_D1 x1, mid_lock x2, test_0 x9, catch x1
+10 Blue 2             blue     36 parts,  150 g if solid, height 8: geneva_wheel x1, test_0 x3, test_01 x6, test__ x6, test_1 x18, test_0_ x2
+11 Blue 3             blue      8 parts,   21 g if solid, height 8: test_0_ x4, spring_washer x4
+12 Red 1              red      36 parts,  294 g if solid, height 34: cam_disc x1, crank_arm x1, recentre_disc x1, move_lever x1, hook x1, bell_hammer x1, sprocket_O x4, sprocket_I x4, eq_pinion_power x1, eq_pinion_far x1, write_1 x7, tape_cap_start x1, tape_cap_end x1, wedge x11
+13 Red 2              red      54 parts,  146 g if solid, height 10: write_1 x11, write_0 x18, write__ x6, tape_gear x1, wedge x17, grip_cap x1
+14 Black 1            black    35 parts,  238 g if solid, height 64: belt_tube x1, equaliser_bar x1, strip_8 x2, idler_tube x1, drum_tube x2, crank_tube x1, link_I x19, prop x2, strip_1 x3, cam_roller x1, crank_spacer x1, hook_roller x1
+15 Black 2            black    46 parts,  119 g if solid, height 56: link_I x5, drum_washer x3, bushing_plate x4, bushing_outer x3, bushing_thin x1, hex_washer x1, crank_roller x1, crank_washer x1, sleeve_6.8 x3, sleeve_27.2 x2, sleeve_20.2 x2, sleeve_12.2 x1, sleeve_36.0 x1, sleeve_55.6 x4, guide_roller x4, slider_roller x1, rod_cap x4, collar_8 x3, spacer_1.2 x1, spacer_27.6 x1
+16 Extra test keys    blue     40 parts,  145 g if solid, height 8: test_0 x12, test__ x12, test_1 x9, test_0_ x3, test__1 x2, test_01 x2
+17 Extra write keys   red      31 parts,  108 g if solid, height 7: write_0 x10, write__ x4, write_1 x14, bell_key x3

@@ -1,0 +1,12 @@
+# Python 3.11. The exact versions the parts were made with: other versions of the geometry packages may give slightly different meshes.
+embreex==4.4.0.post1
+manifold3d==4.0.0
+matplotlib==3.11.2
+meshoptimizer==0.2.30a0
+mujoco==4.2.0
+numpy==2.4.6
+pillow==13.0.0
+reportlab==5.2.0
+scipy==1.17.1
+shapely==2.2.0
+trimesh==5.2.6

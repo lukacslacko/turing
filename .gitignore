@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+.venv/
+
+# made again by the scripts in cad/ (see DESIGN.md, "Source code")
+/out/tmp/
+/out/pics/
+/out/steps/
+/out/thumbs/
+/out/*.txt
+
+# superseded versions, kept on the author's computer only
+/old/

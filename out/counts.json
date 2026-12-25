@@ -1,0 +1,695 @@
+{
+ "parts": {
+  "side_plate_power": {
+   "n": 1,
+   "colour": "cream",
+   "plates": {
+    "1": 1
+   }
+  },
+  "side_plate_far": {
+   "n": 1,
+   "colour": "cream",
+   "plates": {
+    "2": 1
+   }
+  },
+  "outer_plate": {
+   "n": 1,
+   "colour": "cream",
+   "plates": {
+    "3": 1
+   }
+  },
+  "tie_long": {
+   "n": 4,
+   "colour": "yellow",
+   "plates": {
+    "6": 4
+   }
+  },
+  "tie_short": {
+   "n": 5,
+   "colour": "yellow",
+   "plates": {
+    "6": 2,
+    "7": 3
+   }
+  },
+  "wedge": {
+   "n": 28,
+   "colour": "red",
+   "plates": {
+    "0": 1,
+    "12": 11,
+    "13": 17
+   }
+  },
+  "prop": {
+   "n": 2,
+   "colour": "black",
+   "plates": {
+    "14": 2
+   }
+  },
+  "deck": {
+   "n": 1,
+   "colour": "cream",
+   "plates": {
+    "4": 1
+   }
+  },
+  "bridge": {
+   "n": 1,
+   "colour": "yellow",
+   "plates": {
+    "7": 1
+   }
+  },
+  "gate_power": {
+   "n": 1,
+   "colour": "blue",
+   "plates": {
+    "9": 1
+   }
+  },
+  "gate_far": {
+   "n": 1,
+   "colour": "blue",
+   "plates": {
+    "9": 1
+   }
+  },
+  "slider": {
+   "n": 1,
+   "colour": "yellow",
+   "plates": {
+    "7": 1
+   }
+  },
+  "hook": {
+   "n": 1,
+   "colour": "red",
+   "plates": {
+    "12": 1
+   }
+  },
+  "cam_disc": {
+   "n": 1,
+   "colour": "red",
+   "plates": {
+    "12": 1
+   }
+  },
+  "guide_roller": {
+   "n": 4,
+   "colour": "black",
+   "plates": {
+    "15": 4
+   }
+  },
+  "slider_roller": {
+   "n": 1,
+   "colour": "black",
+   "plates": {
+    "15": 1
+   }
+  },
+  "rod_cap": {
+   "n": 4,
+   "colour": "black",
+   "plates": {
+    "15": 4
+   }
+  },
+  "crank_spacer": {
+   "n": 1,
+   "colour": "black",
+   "plates": {
+    "14": 1
+   }
+  },
+  "crank_roller": {
+   "n": 1,
+   "colour": "black",
+   "plates": {
+    "15": 1
+   }
+  },
+  "crank_washer": {
+   "n": 1,
+   "colour": "black",
+   "plates": {
+    "15": 1
+   }
+  },
+  "hook_roller": {
+   "n": 1,
+   "colour": "black",
+   "plates": {
+    "14": 1
+   }
+  },
+  "cam_roller": {
+   "n": 1,
+   "colour": "black",
+   "plates": {
+    "14": 1
+   }
+  },
+  "equaliser_bar": {
+   "n": 1,
+   "colour": "black",
+   "plates": {
+    "14": 1
+   }
+  },
+  "eq_pinion_power": {
+   "n": 1,
+   "colour": "red",
+   "plates": {
+    "12": 1
+   }
+  },
+  "eq_pinion_far": {
+   "n": 1,
+   "colour": "red",
+   "plates": {
+    "12": 1
+   }
+  },
+  "bushing_plate": {
+   "n": 4,
+   "colour": "black",
+   "plates": {
+    "0": 1,
+    "15": 4
+   }
+  },
+  "crank_tube": {
+   "n": 1,
+   "colour": "black",
+   "plates": {
+    "14": 1
+   }
+  },
+  "hex_washer": {
+   "n": 1,
+   "colour": "black",
+   "plates": {
+    "15": 1
+   }
+  },
+  "gear_crank": {
+   "n": 1,
+   "colour": "yellow",
+   "plates": {
+    "8": 1
+   }
+  },
+  "gear_D1": {
+   "n": 1,
+   "colour": "yellow",
+   "plates": {
+    "8": 1
+   }
+  },
+  "gear_D2": {
+   "n": 1,
+   "colour": "yellow",
+   "plates": {
+    "8": 1
+   }
+  },
+  "sleeve_6.8": {
+   "n": 3,
+   "colour": "black",
+   "plates": {
+    "0": 1,
+    "15": 3
+   }
+  },
+  "bushing_outer": {
+   "n": 3,
+   "colour": "black",
+   "plates": {
+    "15": 3
+   }
+  },
+  "crank_arm": {
+   "n": 1,
+   "colour": "red",
+   "plates": {
+    "12": 1
+   }
+  },
+  "grip": {
+   "n": 1,
+   "colour": "yellow",
+   "plates": {
+    "8": 1
+   }
+  },
+  "grip_cap": {
+   "n": 1,
+   "colour": "red",
+   "plates": {
+    "13": 1
+   }
+  },
+  "drum_tube": {
+   "n": 2,
+   "colour": "black",
+   "plates": {
+    "14": 2
+   }
+  },
+  "sleeve_27.2": {
+   "n": 2,
+   "colour": "black",
+   "plates": {
+    "15": 2
+   }
+  },
+  "recentre_disc": {
+   "n": 1,
+   "colour": "red",
+   "plates": {
+    "12": 1
+   }
+  },
+  "sleeve_20.2": {
+   "n": 2,
+   "colour": "black",
+   "plates": {
+    "15": 2
+   }
+  },
+  "mid_lock": {
+   "n": 2,
+   "colour": "blue",
+   "plates": {
+    "9": 2
+   }
+  },
+  "carrier_D1": {
+   "n": 1,
+   "colour": "blue",
+   "plates": {
+    "9": 1
+   }
+  },
+  "carrier_D2": {
+   "n": 1,
+   "colour": "blue",
+   "plates": {
+    "9": 1
+   }
+  },
+  "sleeve_12.2": {
+   "n": 1,
+   "colour": "black",
+   "plates": {
+    "15": 1
+   }
+  },
+  "collar_8": {
+   "n": 3,
+   "colour": "black",
+   "plates": {
+    "15": 3
+   }
+  },
+  "geneva_driver": {
+   "n": 1,
+   "colour": "yellow",
+   "plates": {
+    "8": 1
+   }
+  },
+  "geneva_wheel": {
+   "n": 1,
+   "colour": "blue",
+   "plates": {
+    "10": 1
+   }
+  },
+  "spacer_27.6": {
+   "n": 1,
+   "colour": "black",
+   "plates": {
+    "15": 1
+   }
+  },
+  "spacer_1.2": {
+   "n": 1,
+   "colour": "black",
+   "plates": {
+    "15": 1
+   }
+  },
+  "belt_tube": {
+   "n": 1,
+   "colour": "black",
+   "plates": {
+    "14": 1
+   }
+  },
+  "idler_tube": {
+   "n": 1,
+   "colour": "black",
+   "plates": {
+    "14": 1
+   }
+  },
+  "sleeve_36.0": {
+   "n": 1,
+   "colour": "black",
+   "plates": {
+    "15": 1
+   }
+  },
+  "bushing_thin": {
+   "n": 1,
+   "colour": "black",
+   "plates": {
+    "15": 1
+   }
+  },
+  "sprocket_O": {
+   "n": 4,
+   "colour": "red",
+   "plates": {
+    "12": 4
+   }
+  },
+  "sprocket_I": {
+   "n": 4,
+   "colour": "red",
+   "plates": {
+    "12": 4
+   }
+  },
+  "sleeve_55.6": {
+   "n": 4,
+   "colour": "black",
+   "plates": {
+    "15": 4
+   }
+  },
+  "spring_washer": {
+   "n": 4,
+   "colour": "blue",
+   "plates": {
+    "11": 4
+   }
+  },
+  "drum_washer": {
+   "n": 3,
+   "colour": "black",
+   "plates": {
+    "15": 3
+   }
+  },
+  "star": {
+   "n": 1,
+   "colour": "yellow",
+   "plates": {
+    "7": 1
+   }
+  },
+  "tape_gear": {
+   "n": 1,
+   "colour": "red",
+   "plates": {
+    "13": 1
+   }
+  },
+  "move_lever": {
+   "n": 1,
+   "colour": "red",
+   "plates": {
+    "12": 1
+   }
+  },
+  "recentre_arm": {
+   "n": 1,
+   "colour": "yellow",
+   "plates": {
+    "7": 1
+   }
+  },
+  "fork": {
+   "n": 1,
+   "colour": "yellow",
+   "plates": {
+    "7": 1
+   }
+  },
+  "strip_1": {
+   "n": 3,
+   "colour": "black",
+   "plates": {
+    "0": 1,
+    "14": 3
+   }
+  },
+  "lever": {
+   "n": 18,
+   "colour": "cream",
+   "plates": {
+    "0": 1,
+    "3": 11,
+    "4": 7
+   }
+  },
+  "tape_segment": {
+   "n": 2,
+   "colour": "blue",
+   "plates": {
+    "9": 2
+   }
+  },
+  "tape_cap_start": {
+   "n": 1,
+   "colour": "red",
+   "plates": {
+    "12": 1
+   }
+  },
+  "tape_cap_end": {
+   "n": 1,
+   "colour": "red",
+   "plates": {
+    "12": 1
+   }
+  },
+  "bowtie": {
+   "n": 8,
+   "colour": "yellow",
+   "plates": {
+    "6": 8
+   }
+  },
+  "strip_8": {
+   "n": 2,
+   "colour": "black",
+   "plates": {
+    "14": 2
+   }
+  },
+  "bell_stand": {
+   "n": 1,
+   "colour": "blue",
+   "plates": {
+    "9": 1
+   }
+  },
+  "bell_hammer": {
+   "n": 1,
+   "colour": "red",
+   "plates": {
+    "12": 1
+   }
+  },
+  "catch": {
+   "n": 1,
+   "colour": "blue",
+   "plates": {
+    "9": 1
+   }
+  },
+  "link_I": {
+   "n": 24,
+   "colour": "black",
+   "plates": {
+    "0": 1,
+    "14": 19,
+    "15": 5
+   }
+  },
+  "link_O": {
+   "n": 24,
+   "colour": "cream",
+   "plates": {
+    "0": 2,
+    "5": 24
+   }
+  },
+  "bar": {
+   "n": 24,
+   "colour": "yellow",
+   "plates": {
+    "6": 13,
+    "7": 11
+   }
+  },
+  "test_0": {
+   "n": 12,
+   "colour": "blue",
+   "plates": {
+    "9": 9,
+    "10": 3,
+    "16": 12
+   }
+  },
+  "test_01": {
+   "n": 6,
+   "colour": "blue",
+   "plates": {
+    "10": 6,
+    "16": 2
+   }
+  },
+  "test__": {
+   "n": 6,
+   "colour": "blue",
+   "plates": {
+    "10": 6,
+    "16": 12
+   }
+  },
+  "test_1": {
+   "n": 18,
+   "colour": "blue",
+   "plates": {
+    "0": 1,
+    "10": 18,
+    "16": 9
+   }
+  },
+  "test_0_": {
+   "n": 6,
+   "colour": "blue",
+   "plates": {
+    "10": 2,
+    "11": 4,
+    "16": 3
+   }
+  },
+  "write_1": {
+   "n": 18,
+   "colour": "red",
+   "plates": {
+    "0": 1,
+    "12": 7,
+    "13": 11,
+    "17": 14
+   }
+  },
+  "write_0": {
+   "n": 18,
+   "colour": "red",
+   "plates": {
+    "13": 18,
+    "17": 10
+   }
+  },
+  "write__": {
+   "n": 6,
+   "colour": "red",
+   "plates": {
+    "13": 6,
+    "17": 4
+   }
+  },
+  "bell_key": {
+   "n": 6,
+   "colour": "yellow",
+   "plates": {
+    "7": 6,
+    "17": 3
+   }
+  },
+  "fit_chip": {
+   "n": 1,
+   "colour": "any",
+   "plates": {
+    "0": 1
+   }
+  },
+  "fit_cell": {
+   "n": 1,
+   "colour": "any",
+   "plates": {
+    "0": 1
+   }
+  },
+  "fit_bar": {
+   "n": 1,
+   "colour": "any",
+   "plates": {
+    "0": 1
+   }
+  },
+  "fit_tube": {
+   "n": 1,
+   "colour": "any",
+   "plates": {
+    "0": 1
+   }
+  },
+  "fit_tie": {
+   "n": 1,
+   "colour": "any",
+   "plates": {
+    "0": 1
+   }
+  },
+  "test__1": {
+   "n": 1,
+   "colour": "blue",
+   "plates": {
+    "16": 2
+   }
+  }
+ },
+ "steel": {
+  "#4x95": 2,
+  "#5x95": 2,
+  "#5x198": 1,
+  "#5x207": 1,
+  "#8x19": 1,
+  "#8x14.5": 2,
+  "#5x23": 1,
+  "#5x14": 1,
+  "#8x72.5": 1,
+  "#8x55": 1,
+  "#4x30": 1,
+  "#8x212": 2,
+  "#5x11": 2,
+  "#5x13.5": 1,
+  "#5x56.5": 1,
+  "#8x216": 1,
+  "#8x166": 1,
+  "#5x166": 1,
+  "#4x100.5": 1,
+  "#4x86": 1,
+  "#4x18.5": 2,
+  "#4x333": 1,
+  "o3": 19,
+  "#5x90": 1,
+  "#4x13.5": 1,
+  "o5": 1
+ }
+}

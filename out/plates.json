@@ -1,0 +1,128 @@
+{
+ "0": {
+  "name": "Fit test",
+  "colour": "any",
+  "time": 7913.0,
+  "weight": 67.49,
+  "warn": []
+ },
+ "2": {
+  "name": "Side plate far",
+  "colour": "cream",
+  "time": 15334.0,
+  "weight": 177.1,
+  "warn": []
+ },
+ "1": {
+  "name": "Side plate power",
+  "colour": "cream",
+  "time": 17093.0,
+  "weight": 193.36,
+  "warn": []
+ },
+ "4": {
+  "name": "Cream 2",
+  "colour": "cream",
+  "time": 17369.0,
+  "weight": 175.92,
+  "warn": []
+ },
+ "5": {
+  "name": "Cream 3",
+  "colour": "cream",
+  "time": 5788.0,
+  "weight": 48.12,
+  "warn": []
+ },
+ "3": {
+  "name": "Cream 1",
+  "colour": "cream",
+  "time": 14122.0,
+  "weight": 127.73,
+  "warn": []
+ },
+ "6": {
+  "name": "Yellow 1",
+  "colour": "yellow",
+  "time": 27771.0,
+  "weight": 264.0,
+  "warn": []
+ },
+ "8": {
+  "name": "Yellow 3",
+  "colour": "yellow",
+  "time": 11914.0,
+  "weight": 92.49,
+  "warn": []
+ },
+ "7": {
+  "name": "Yellow 2",
+  "colour": "yellow",
+  "time": 27706.0,
+  "weight": 241.54,
+  "warn": []
+ },
+ "11": {
+  "name": "Blue 3",
+  "colour": "blue",
+  "time": 2717.0,
+  "weight": 19.53,
+  "warn": []
+ },
+ "9": {
+  "name": "Blue 1",
+  "colour": "blue",
+  "time": 32084.0,
+  "weight": 327.6,
+  "warn": []
+ },
+ "10": {
+  "name": "Blue 2",
+  "colour": "blue",
+  "time": 17889.0,
+  "weight": 131.33,
+  "warn": []
+ },
+ "12": {
+  "name": "Red 1",
+  "colour": "red",
+  "time": 20587.0,
+  "weight": 189.52,
+  "warn": []
+ },
+ "13": {
+  "name": "Red 2",
+  "colour": "red",
+  "time": 14192.0,
+  "weight": 112.1,
+  "warn": []
+ },
+ "14": {
+  "name": "Black 1",
+  "colour": "black",
+  "time": 20665.0,
+  "weight": 208.35,
+  "warn": []
+ },
+ "16": {
+  "name": "Extra test keys",
+  "colour": "blue",
+  "time": 18073.0,
+  "weight": 130.31,
+  "warn": []
+ },
+ "17": {
+  "name": "Extra write keys",
+  "colour": "red",
+  "time": 10336.0,
+  "weight": 81.12,
+  "warn": []
+ },
+ "15": {
+  "name": "Black 2",
+  "colour": "black",
+  "time": 17495.0,
+  "weight": 111.51,
+  "warn": []
+ }
+}

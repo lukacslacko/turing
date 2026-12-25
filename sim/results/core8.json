@@ -1,0 +1,2873 @@
+[
+ {
+  "cfg": {
+   "seed": 900,
+   "mu": 0.54,
+   "rps": 1.27,
+   "dy": -0.06,
+   "dx": 0.71,
+   "kdet": 0.76,
+   "kstrip": 0.75,
+   "s_off": 0.19,
+   "gate_fric": 0.23,
+   "ltilt": 0.46,
+   "tplay": 0.93
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 18.27,
+   "Flift": -12.99,
+   "torque": 454.15,
+   "dist": 0.27,
+   "resid": 0.0,
+   "lagmax": 0.03,
+   "flexmax": 2.54,
+   "hook": 0.0,
+   "Tdrum": 316.71,
+   "Fd": 0.0,
+   "roll": 2.42,
+   "ta": 0.0
+  },
+  "miss": [
+   3.86,
+   4.58
+  ],
+  "move": [
+   20.27,
+   21.12
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 901,
+   "mu": 0.52,
+   "rps": 0.79,
+   "dy": -1.07,
+   "dx": 0.42,
+   "kdet": 1.15,
+   "kstrip": 1.09,
+   "s_off": 0.19,
+   "gate_fric": 0.26,
+   "ltilt": -0.21,
+   "tplay": 0.64
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 14.11,
+   "Flift": -10.16,
+   "torque": 363.52,
+   "dist": 0.25,
+   "resid": 0.0,
+   "lagmax": 0.03,
+   "flexmax": 3.15,
+   "hook": 0.0,
+   "Tdrum": 217.39,
+   "Fd": 0.0,
+   "roll": 1.36,
+   "ta": 0.0
+  },
+  "miss": [
+   3.7,
+   4.63
+  ],
+  "move": [
+   18.41,
+   19.06
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 902,
+   "mu": 0.39,
+   "rps": 0.98,
+   "dy": -0.95,
+   "dx": 0.36,
+   "kdet": 1.2,
+   "kstrip": 0.98,
+   "s_off": 0.27,
+   "gate_fric": 0.16,
+   "ltilt": -0.29,
+   "tplay": 0.45
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 14.96,
+   "Flift": -10.29,
+   "torque": 394.37,
+   "dist": 0.41,
+   "resid": 0.0,
+   "lagmax": 0.01,
+   "flexmax": 2.24,
+   "hook": 0.0,
+   "Tdrum": 199.58,
+   "Fd": 0.0,
+   "roll": 1.81,
+   "ta": 0.0
+  },
+  "miss": [
+   4.5,
+   4.76
+  ],
+  "move": [
+   18.8,
+   20.24
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 903,
+   "mu": 0.22,
+   "rps": 0.59,
+   "dy": 1.14,
+   "dx": 0.61,
+   "kdet": 0.97,
+   "kstrip": 0.95,
+   "s_off": -0.22,
+   "gate_fric": 0.23,
+   "ltilt": 0.07,
+   "tplay": 0.5
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 6.64,
+   "Flift": -11.27,
+   "torque": 320.07,
+   "dist": 0.67,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.1,
+   "hook": 0.0,
+   "Tdrum": 78.92,
+   "Fd": 0.0,
+   "roll": 1.79,
+   "ta": 0.0
+  },
+  "miss": [
+   4.11,
+   4.85
+  ],
+  "move": [
+   19.21,
+   20.03
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 904,
+   "mu": 0.51,
+   "rps": 0.94,
+   "dy": -0.47,
+   "dx": -0.29,
+   "kdet": 1.36,
+   "kstrip": 0.88,
+   "s_off": -0.29,
+   "gate_fric": 0.26,
+   "ltilt": -0.15,
+   "tplay": 0.55
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 17.93,
+   "Flift": -10.2,
+   "torque": 489.05,
+   "dist": 0.22,
+   "resid": 0.0,
+   "lagmax": 0.04,
+   "flexmax": 2.13,
+   "hook": 0.0,
+   "Tdrum": 257.98,
+   "Fd": 0.0,
+   "roll": 2.04,
+   "ta": 0.0
+  },
+  "miss": [
+   4.83,
+   4.83
+  ],
+  "move": [
+   18.37,
+   20.56
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 905,
+   "mu": 0.57,
+   "rps": 0.57,
+   "dy": -0.53,
+   "dx": -0.11,
+   "kdet": 0.86,
+   "kstrip": 0.77,
+   "s_off": 0.12,
+   "gate_fric": 0.19,
+   "ltilt": 0.25,
+   "tplay": 0.49
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 13.34,
+   "Flift": -11.09,
+   "torque": 355.9,
+   "dist": 0.3,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.77,
+   "hook": 0.0,
+   "Tdrum": 175.87,
+   "Fd": 0.0,
+   "roll": 2.33,
+   "ta": 0.0
+  },
+  "miss": [
+   3.81,
+   4.54
+  ],
+  "move": [
+   19.22,
+   19.22
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 906,
+   "mu": 0.26,
+   "rps": 0.61,
+   "dy": 0.24,
+   "dx": -0.85,
+   "kdet": 1.15,
+   "kstrip": 0.88,
+   "s_off": -0.06,
+   "gate_fric": 0.13,
+   "ltilt": -0.24,
+   "tplay": 0.74
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 9.68,
+   "Flift": -9.99,
+   "torque": 258.99,
+   "dist": 0.37,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.29,
+   "hook": 0.0,
+   "Tdrum": 121.48,
+   "Fd": 0.0,
+   "roll": 2.49,
+   "ta": 0.0
+  },
+  "miss": [
+   3.76,
+   4.53
+  ],
+  "move": [
+   17.98,
+   19.98
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 907,
+   "mu": 0.64,
+   "rps": 1.43,
+   "dy": -0.26,
+   "dx": 0.31,
+   "kdet": 0.83,
+   "kstrip": 0.73,
+   "s_off": -0.04,
+   "gate_fric": 0.14,
+   "ltilt": 0.29,
+   "tplay": 0.48
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 21.98,
+   "Flift": -16.13,
+   "torque": 602.52,
+   "dist": 0.3,
+   "resid": 0.0,
+   "lagmax": 0.04,
+   "flexmax": 2.56,
+   "hook": 0.0,
+   "Tdrum": 593.7,
+   "Fd": 0.0,
+   "roll": 2.57,
+   "ta": 0.0
+  },
+  "miss": [
+   4.58,
+   4.83
+  ],
+  "move": [
+   18.89,
+   19.62
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 908,
+   "mu": 0.4,
+   "rps": 0.84,
+   "dy": -0.55,
+   "dx": -0.49,
+   "kdet": 1.39,
+   "kstrip": 1.13,
+   "s_off": -0.29,
+   "gate_fric": 0.26,
+   "ltilt": -0.44,
+   "tplay": 0.86
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 15.16,
+   "Flift": -9.94,
+   "torque": 406.82,
+   "dist": 0.14,
+   "resid": 0.0,
+   "lagmax": 0.01,
+   "flexmax": 1.8,
+   "hook": 0.0,
+   "Tdrum": 154.49,
+   "Fd": 0.0,
+   "roll": 1.09,
+   "ta": 0.0
+  },
+  "miss": [
+   4.24,
+   4.4
+  ],
+  "move": [
+   18.89,
+   19.99
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 909,
+   "mu": 0.32,
+   "rps": 0.77,
+   "dy": 1.19,
+   "dx": 0.37,
+   "kdet": 0.72,
+   "kstrip": 0.78,
+   "s_off": 0.15,
+   "gate_fric": 0.27,
+   "ltilt": 0.49,
+   "tplay": 0.92
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 2.28,
+   "Flift": -9.94,
+   "torque": 204.85,
+   "dist": 0.18,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.4,
+   "hook": 0.0,
+   "Tdrum": 204.85,
+   "Fd": 0.0,
+   "roll": 1.37,
+   "ta": 0.0
+  },
+  "miss": [
+   3.88,
+   4.7
+  ],
+  "move": [
+   18.35,
+   18.82
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 910,
+   "mu": 0.5,
+   "rps": 0.94,
+   "dy": 0.48,
+   "dx": -0.61,
+   "kdet": 1.26,
+   "kstrip": 0.9,
+   "s_off": -0.25,
+   "gate_fric": 0.17,
+   "ltilt": 0.19,
+   "tplay": 0.89
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 15.92,
+   "Flift": -10.86,
+   "torque": 435.43,
+   "dist": 0.09,
+   "resid": 0.0,
+   "lagmax": 0.01,
+   "flexmax": 2.14,
+   "hook": 0.0,
+   "Tdrum": 315.85,
+   "Fd": 0.0,
+   "roll": 1.98,
+   "ta": 0.0
+  },
+  "miss": [
+   3.67,
+   4.13
+  ],
+  "move": [
+   18.88,
+   19.4
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 911,
+   "mu": 0.37,
+   "rps": 0.43,
+   "dy": -0.5,
+   "dx": -0.21,
+   "kdet": 1.17,
+   "kstrip": 1.17,
+   "s_off": 0.28,
+   "gate_fric": 0.23,
+   "ltilt": 0.38,
+   "tplay": 0.66
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 8.41,
+   "Flift": -9.01,
+   "torque": 260.57,
+   "dist": 0.56,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 1.76,
+   "hook": 0.0,
+   "Tdrum": 64.81,
+   "Fd": 0.0,
+   "roll": 1.51,
+   "ta": 0.0
+  },
+  "miss": [
+   4.41,
+   4.72
+  ],
+  "move": [
+   19.04,
+   19.04
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 912,
+   "mu": 0.56,
+   "rps": 1.42,
+   "dy": 0.21,
+   "dx": 0.18,
+   "kdet": 0.8,
+   "kstrip": 1.08,
+   "s_off": 0.28,
+   "gate_fric": 0.34,
+   "ltilt": 0.29,
+   "tplay": 0.99
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 21.59,
+   "Flift": -14.28,
+   "torque": 549.34,
+   "dist": 0.22,
+   "resid": 0.0,
+   "lagmax": 0.04,
+   "flexmax": 2.21,
+   "hook": 0.0,
+   "Tdrum": 484.89,
+   "Fd": 0.0,
+   "roll": 2.82,
+   "ta": 0.0
+  },
+  "miss": [
+   4.51,
+   4.55
+  ],
+  "move": [
+   18.16,
+   22.02
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 913,
+   "mu": 0.3,
+   "rps": 1.39,
+   "dy": 0.46,
+   "dx": -0.47,
+   "kdet": 1.17,
+   "kstrip": 1.3,
+   "s_off": -0.02,
+   "gate_fric": 0.28,
+   "ltilt": -0.04,
+   "tplay": 0.85
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 10.26,
+   "Flift": -12.52,
+   "torque": 261.35,
+   "dist": 0.27,
+   "resid": 0.0,
+   "lagmax": 0.01,
+   "flexmax": 2.39,
+   "hook": 0.0,
+   "Tdrum": 261.35,
+   "Fd": 0.0,
+   "roll": 0.89,
+   "ta": 0.0
+  },
+  "miss": [
+   3.72,
+   4.89
+  ],
+  "move": [
+   20.3,
+   20.3
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 914,
+   "mu": 0.54,
+   "rps": 1.19,
+   "dy": -0.12,
+   "dx": -0.84,
+   "kdet": 0.82,
+   "kstrip": 0.94,
+   "s_off": -0.02,
+   "gate_fric": 0.33,
+   "ltilt": 0.2,
+   "tplay": 0.41
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 3.26,
+   "Flift": -12.28,
+   "torque": 277.78,
+   "dist": 0.13,
+   "resid": 0.0,
+   "lagmax": 0.02,
+   "flexmax": 2.55,
+   "hook": 0.0,
+   "Tdrum": 0.0,
+   "Fd": 0.0,
+   "roll": 1.02,
+   "ta": 0.0
+  },
+  "miss": [
+   3.98,
+   4.54
+  ],
+  "move": null
+ },
+ {
+  "cfg": {
+   "seed": 915,
+   "mu": 0.22,
+   "rps": 0.82,
+   "dy": -0.39,
+   "dx": -0.71,
+   "kdet": 0.86,
+   "kstrip": 1.15,
+   "s_off": -0.29,
+   "gate_fric": 0.35,
+   "ltilt": 0.4,
+   "tplay": 0.84
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 10.73,
+   "Flift": -9.73,
+   "torque": 282.3,
+   "dist": 0.15,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.16,
+   "hook": 0.0,
+   "Tdrum": 187.79,
+   "Fd": 0.0,
+   "roll": 1.22,
+   "ta": 0.0
+  },
+  "miss": [
+   3.59,
+   4.5
+  ],
+  "move": [
+   18.26,
+   21.7
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 916,
+   "mu": 0.42,
+   "rps": 0.75,
+   "dy": 1.06,
+   "dx": 0.7,
+   "kdet": 0.81,
+   "kstrip": 1.04,
+   "s_off": -0.23,
+   "gate_fric": 0.29,
+   "ltilt": -0.48,
+   "tplay": 0.74
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 9.61,
+   "Flift": -8.75,
+   "torque": 261.82,
+   "dist": 0.16,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 1.61,
+   "hook": 0.0,
+   "Tdrum": 153.14,
+   "Fd": 0.0,
+   "roll": 0.79,
+   "ta": 0.0
+  },
+  "miss": [
+   3.88,
+   4.44
+  ],
+  "move": [
+   19.0,
+   19.98
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 917,
+   "mu": 0.46,
+   "rps": 0.53,
+   "dy": 0.84,
+   "dx": -0.82,
+   "kdet": 1.0,
+   "kstrip": 0.85,
+   "s_off": -0.22,
+   "gate_fric": 0.16,
+   "ltilt": 0.27,
+   "tplay": 0.43
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 9.6,
+   "Flift": -8.13,
+   "torque": 273.98,
+   "dist": 0.36,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.48,
+   "hook": 0.0,
+   "Tdrum": 171.07,
+   "Fd": 0.0,
+   "roll": 0.93,
+   "ta": 0.0
+  },
+  "miss": [
+   4.13,
+   4.63
+  ],
+  "move": [
+   19.28,
+   19.28
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 918,
+   "mu": 0.26,
+   "rps": 1.21,
+   "dy": 0.55,
+   "dx": -0.75,
+   "kdet": 1.25,
+   "kstrip": 1.33,
+   "s_off": -0.24,
+   "gate_fric": 0.34,
+   "ltilt": 0.03,
+   "tplay": 0.37
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 14.71,
+   "Flift": -14.18,
+   "torque": 331.11,
+   "dist": 0.29,
+   "resid": 0.0,
+   "lagmax": 0.01,
+   "flexmax": 2.4,
+   "hook": 0.0,
+   "Tdrum": 161.74,
+   "Fd": 0.0,
+   "roll": 2.02,
+   "ta": 0.0
+  },
+  "miss": [
+   4.39,
+   4.86
+  ],
+  "move": [
+   19.18,
+   20.26
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 919,
+   "mu": 0.54,
+   "rps": 1.35,
+   "dy": 0.46,
+   "dx": 0.28,
+   "kdet": 0.95,
+   "kstrip": 1.04,
+   "s_off": -0.27,
+   "gate_fric": 0.33,
+   "ltilt": 0.08,
+   "tplay": 0.39
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 25.67,
+   "Flift": -12.18,
+   "torque": 640.08,
+   "dist": 0.14,
+   "resid": 0.0,
+   "lagmax": 0.1,
+   "flexmax": 2.44,
+   "hook": 0.0,
+   "Tdrum": 333.66,
+   "Fd": 0.0,
+   "roll": 1.62,
+   "ta": 0.0
+  },
+  "miss": [
+   3.85,
+   4.15
+  ],
+  "move": [
+   19.47,
+   20.0
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 920,
+   "mu": 0.55,
+   "rps": 1.09,
+   "dy": 0.65,
+   "dx": -0.18,
+   "kdet": 1.08,
+   "kstrip": 1.24,
+   "s_off": 0.22,
+   "gate_fric": 0.14,
+   "ltilt": 0.32,
+   "tplay": 0.38
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 19.37,
+   "Flift": -11.11,
+   "torque": 512.23,
+   "dist": 0.28,
+   "resid": 0.0,
+   "lagmax": 0.02,
+   "flexmax": 2.35,
+   "hook": 0.0,
+   "Tdrum": 272.98,
+   "Fd": 0.0,
+   "roll": 1.85,
+   "ta": 0.0
+  },
+  "miss": [
+   4.54,
+   4.66
+  ],
+  "move": [
+   19.11,
+   20.19
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 921,
+   "mu": 0.5,
+   "rps": 0.38,
+   "dy": 0.71,
+   "dx": -0.24,
+   "kdet": 1.15,
+   "kstrip": 1.15,
+   "s_off": 0.12,
+   "gate_fric": 0.16,
+   "ltilt": 0.31,
+   "tplay": 0.41
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 7.51,
+   "Flift": -12.62,
+   "torque": 211.78,
+   "dist": 0.28,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.13,
+   "hook": 0.0,
+   "Tdrum": 150.01,
+   "Fd": 0.0,
+   "roll": 2.47,
+   "ta": 0.0
+  },
+  "miss": [
+   4.11,
+   4.53
+  ],
+  "move": [
+   18.57,
+   19.79
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 922,
+   "mu": 0.29,
+   "rps": 1.32,
+   "dy": -0.57,
+   "dx": 0.18,
+   "kdet": 0.76,
+   "kstrip": 1.14,
+   "s_off": 0.12,
+   "gate_fric": 0.35,
+   "ltilt": 0.23,
+   "tplay": 0.61
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 0.0,
+   "Flift": -12.19,
+   "torque": 260.1,
+   "dist": 0.51,
+   "resid": 0.0,
+   "lagmax": 0.02,
+   "flexmax": 2.2,
+   "hook": 0.0,
+   "Tdrum": 192.66,
+   "Fd": 0.0,
+   "roll": 0.95,
+   "ta": 0.0
+  },
+  "miss": [
+   3.8,
+   4.84
+  ],
+  "move": [
+   19.39,
+   20.37
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 923,
+   "mu": 0.24,
+   "rps": 1.18,
+   "dy": 0.1,
+   "dx": -0.44,
+   "kdet": 0.72,
+   "kstrip": 1.31,
+   "s_off": -0.24,
+   "gate_fric": 0.3,
+   "ltilt": 0.0,
+   "tplay": 0.79
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 1.84,
+   "Flift": -11.08,
+   "torque": 240.6,
+   "dist": 0.44,
+   "resid": 0.0,
+   "lagmax": 0.01,
+   "flexmax": 2.03,
+   "hook": 0.0,
+   "Tdrum": 195.33,
+   "Fd": 0.0,
+   "roll": 1.09,
+   "ta": 0.0
+  },
+  "miss": [
+   4.34,
+   4.69
+  ],
+  "move": [
+   19.5,
+   20.36
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 924,
+   "mu": 0.38,
+   "rps": 0.67,
+   "dy": 0.49,
+   "dx": -0.68,
+   "kdet": 1.25,
+   "kstrip": 0.77,
+   "s_off": -0.08,
+   "gate_fric": 0.12,
+   "ltilt": 0.46,
+   "tplay": 0.55
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 11.6,
+   "Flift": -10.14,
+   "torque": 320.61,
+   "dist": 0.33,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.29,
+   "hook": 0.0,
+   "Tdrum": 226.01,
+   "Fd": 0.0,
+   "roll": 1.07,
+   "ta": 0.0
+  },
+  "miss": [
+   4.18,
+   4.9
+  ],
+  "move": [
+   18.37,
+   19.73
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 925,
+   "mu": 0.5,
+   "rps": 0.35,
+   "dy": -1.12,
+   "dx": -0.66,
+   "kdet": 0.82,
+   "kstrip": 0.86,
+   "s_off": -0.15,
+   "gate_fric": 0.34,
+   "ltilt": -0.25,
+   "tplay": 0.39
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 7.17,
+   "Flift": -9.9,
+   "torque": 263.36,
+   "dist": 0.9,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.74,
+   "hook": 0.0,
+   "Tdrum": 181.38,
+   "Fd": 0.0,
+   "roll": 1.65,
+   "ta": 0.0
+  },
+  "miss": [
+   3.66,
+   4.77
+  ],
+  "move": [
+   18.6,
+   19.99
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 926,
+   "mu": 0.61,
+   "rps": 0.76,
+   "dy": 1.04,
+   "dx": -0.52,
+   "kdet": 0.88,
+   "kstrip": 1.25,
+   "s_off": 0.09,
+   "gate_fric": 0.32,
+   "ltilt": 0.44,
+   "tplay": 0.57
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 10.54,
+   "Flift": -8.4,
+   "torque": 305.71,
+   "dist": 0.06,
+   "resid": 0.0,
+   "lagmax": 0.02,
+   "flexmax": 2.02,
+   "hook": 0.0,
+   "Tdrum": 297.22,
+   "Fd": 0.0,
+   "roll": 2.18,
+   "ta": 0.0
+  },
+  "miss": [
+   4.12,
+   4.14
+  ],
+  "move": [
+   19.15,
+   19.73
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 927,
+   "mu": 0.44,
+   "rps": 1.34,
+   "dy": 1.4,
+   "dx": -0.89,
+   "kdet": 0.71,
+   "kstrip": 0.98,
+   "s_off": -0.11,
+   "gate_fric": 0.22,
+   "ltilt": -0.25,
+   "tplay": 0.7
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 11.71,
+   "Flift": -12.53,
+   "torque": 264.68,
+   "dist": 0.39,
+   "resid": 0.0,
+   "lagmax": 0.02,
+   "flexmax": 2.32,
+   "hook": 0.0,
+   "Tdrum": 228.67,
+   "Fd": 0.0,
+   "roll": 1.56,
+   "ta": 0.0
+  },
+  "miss": [
+   4.17,
+   4.72
+  ],
+  "move": [
+   19.59,
+   20.55
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 928,
+   "mu": 0.39,
+   "rps": 1.48,
+   "dy": -0.91,
+   "dx": 0.94,
+   "kdet": 1.38,
+   "kstrip": 1.02,
+   "s_off": -0.2,
+   "gate_fric": 0.24,
+   "ltilt": 0.1,
+   "tplay": 0.97
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 20.21,
+   "Flift": -12.52,
+   "torque": 519.4,
+   "dist": 0.11,
+   "resid": 0.0,
+   "lagmax": 0.02,
+   "flexmax": 2.05,
+   "hook": 0.0,
+   "Tdrum": 384.48,
+   "Fd": 0.0,
+   "roll": 1.52,
+   "ta": 0.0
+  },
+  "miss": [
+   3.8,
+   4.61
+  ],
+  "move": [
+   18.33,
+   21.14
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 929,
+   "mu": 0.2,
+   "rps": 1.3,
+   "dy": -0.39,
+   "dx": 0.97,
+   "kdet": 1.32,
+   "kstrip": 0.73,
+   "s_off": 0.09,
+   "gate_fric": 0.12,
+   "ltilt": -0.1,
+   "tplay": 0.66
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 9.09,
+   "Flift": -13.32,
+   "torque": 257.9,
+   "dist": 0.07,
+   "resid": 0.0,
+   "lagmax": 0.01,
+   "flexmax": 2.09,
+   "hook": 0.0,
+   "Tdrum": 195.09,
+   "Fd": 0.0,
+   "roll": 1.16,
+   "ta": 0.0
+  },
+  "miss": [
+   3.78,
+   4.04
+  ],
+  "move": [
+   19.71,
+   19.83
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 930,
+   "mu": 0.59,
+   "rps": 0.85,
+   "dy": -0.39,
+   "dx": 0.75,
+   "kdet": 0.81,
+   "kstrip": 1.17,
+   "s_off": 0.14,
+   "gate_fric": 0.28,
+   "ltilt": 0.06,
+   "tplay": 0.98
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 14.24,
+   "Flift": -10.74,
+   "torque": 362.37,
+   "dist": 0.07,
+   "resid": 0.0,
+   "lagmax": 0.02,
+   "flexmax": 2.61,
+   "hook": 0.0,
+   "Tdrum": 230.43,
+   "Fd": 0.0,
+   "roll": 1.71,
+   "ta": 0.0
+  },
+  "miss": [
+   3.67,
+   3.96
+  ],
+  "move": [
+   17.83,
+   18.75
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 931,
+   "mu": 0.37,
+   "rps": 1.17,
+   "dy": -0.94,
+   "dx": -0.48,
+   "kdet": 1.1,
+   "kstrip": 0.9,
+   "s_off": -0.27,
+   "gate_fric": 0.13,
+   "ltilt": -0.15,
+   "tplay": 0.81
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 17.57,
+   "Flift": -9.95,
+   "torque": 478.13,
+   "dist": 0.24,
+   "resid": 0.0,
+   "lagmax": 0.01,
+   "flexmax": 2.27,
+   "hook": 0.0,
+   "Tdrum": 281.88,
+   "Fd": 0.0,
+   "roll": 0.8,
+   "ta": 0.0
+  },
+  "miss": [
+   4.07,
+   4.81
+  ],
+  "move": [
+   18.82,
+   20.83
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 932,
+   "mu": 0.23,
+   "rps": 0.35,
+   "dy": 1.11,
+   "dx": 0.12,
+   "kdet": 0.85,
+   "kstrip": 1.03,
+   "s_off": -0.28,
+   "gate_fric": 0.38,
+   "ltilt": -0.09,
+   "tplay": 0.84
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 5.44,
+   "Flift": -8.56,
+   "torque": 154.02,
+   "dist": 0.89,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 1.84,
+   "hook": 0.0,
+   "Tdrum": 95.26,
+   "Fd": 0.0,
+   "roll": 1.73,
+   "ta": 0.0
+  },
+  "miss": [
+   4.82,
+   4.82
+  ],
+  "move": [
+   17.96,
+   19.98
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 933,
+   "mu": 0.49,
+   "rps": 0.61,
+   "dy": 0.28,
+   "dx": -0.86,
+   "kdet": 0.73,
+   "kstrip": 1.06,
+   "s_off": -0.1,
+   "gate_fric": 0.26,
+   "ltilt": -0.38,
+   "tplay": 0.9
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 8.84,
+   "Flift": -7.98,
+   "torque": 246.41,
+   "dist": 0.25,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.04,
+   "hook": 0.0,
+   "Tdrum": 164.79,
+   "Fd": 0.0,
+   "roll": 0.73,
+   "ta": 0.0
+  },
+  "miss": [
+   4.05,
+   4.49
+  ],
+  "move": [
+   18.81,
+   19.75
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 934,
+   "mu": 0.3,
+   "rps": 0.34,
+   "dy": 0.65,
+   "dx": -0.34,
+   "kdet": 0.77,
+   "kstrip": 1.29,
+   "s_off": 0.13,
+   "gate_fric": 0.37,
+   "ltilt": -0.23,
+   "tplay": 0.66
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 4.83,
+   "Flift": -7.26,
+   "torque": 132.48,
+   "dist": 0.52,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 1.27,
+   "hook": 0.0,
+   "Tdrum": 101.12,
+   "Fd": 0.0,
+   "roll": 1.97,
+   "ta": 0.0
+  },
+  "miss": [
+   3.95,
+   4.44
+  ],
+  "move": [
+   18.09,
+   20.0
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 935,
+   "mu": 0.41,
+   "rps": 1.31,
+   "dy": 1.27,
+   "dx": -0.97,
+   "kdet": 1.28,
+   "kstrip": 0.85,
+   "s_off": -0.01,
+   "gate_fric": 0.29,
+   "ltilt": 0.29,
+   "tplay": 0.51
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 21.2,
+   "Flift": -12.34,
+   "torque": 555.37,
+   "dist": 0.25,
+   "resid": 0.0,
+   "lagmax": 0.02,
+   "flexmax": 2.37,
+   "hook": 0.0,
+   "Tdrum": 245.94,
+   "Fd": 0.0,
+   "roll": 1.45,
+   "ta": 0.0
+  },
+  "miss": [
+   3.91,
+   4.87
+  ],
+  "move": [
+   18.78,
+   20.32
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 936,
+   "mu": 0.33,
+   "rps": 0.92,
+   "dy": 0.75,
+   "dx": 0.69,
+   "kdet": 0.8,
+   "kstrip": 1.23,
+   "s_off": -0.05,
+   "gate_fric": 0.11,
+   "ltilt": 0.45,
+   "tplay": 0.35
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 0.0,
+   "Flift": -10.78,
+   "torque": 200.83,
+   "dist": 0.39,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.28,
+   "hook": 0.0,
+   "Tdrum": 125.55,
+   "Fd": 0.0,
+   "roll": 1.5,
+   "ta": 0.0
+  },
+  "miss": [
+   3.82,
+   4.9
+  ],
+  "move": [
+   19.38,
+   19.72
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 937,
+   "mu": 0.35,
+   "rps": 0.37,
+   "dy": 0.46,
+   "dx": -0.65,
+   "kdet": 0.78,
+   "kstrip": 0.83,
+   "s_off": 0.01,
+   "gate_fric": 0.19,
+   "ltilt": -0.25,
+   "tplay": 0.63
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 5.62,
+   "Flift": -6.52,
+   "torque": 145.46,
+   "dist": 0.84,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 1.95,
+   "hook": 0.0,
+   "Tdrum": 106.67,
+   "Fd": 0.0,
+   "roll": 1.01,
+   "ta": 0.0
+  },
+  "miss": [
+   4.39,
+   4.9
+  ],
+  "move": [
+   18.37,
+   19.08
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 938,
+   "mu": 0.4,
+   "rps": 1.2,
+   "dy": 0.4,
+   "dx": -0.16,
+   "kdet": 1.07,
+   "kstrip": 0.86,
+   "s_off": -0.1,
+   "gate_fric": 0.25,
+   "ltilt": -0.23,
+   "tplay": 0.72
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 16.58,
+   "Flift": -10.79,
+   "torque": 423.2,
+   "dist": 0.25,
+   "resid": 0.0,
+   "lagmax": 0.02,
+   "flexmax": 2.26,
+   "hook": 0.0,
+   "Tdrum": 297.15,
+   "Fd": 0.0,
+   "roll": 1.78,
+   "ta": 0.0
+  },
+  "miss": [
+   4.55,
+   4.86
+  ],
+  "move": [
+   19.26,
+   21.38
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 939,
+   "mu": 0.37,
+   "rps": 0.84,
+   "dy": 1.19,
+   "dx": 0.81,
+   "kdet": 1.21,
+   "kstrip": 1.13,
+   "s_off": 0.2,
+   "gate_fric": 0.37,
+   "ltilt": -0.4,
+   "tplay": 0.94
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 13.83,
+   "Flift": -11.61,
+   "torque": 374.59,
+   "dist": 0.07,
+   "resid": 0.0,
+   "lagmax": 0.01,
+   "flexmax": 1.79,
+   "hook": 0.0,
+   "Tdrum": 245.38,
+   "Fd": 0.0,
+   "roll": 1.18,
+   "ta": 0.0
+  },
+  "miss": [
+   3.98,
+   3.98
+  ],
+  "move": [
+   18.1,
+   19.59
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 940,
+   "mu": 0.27,
+   "rps": 0.34,
+   "dy": -0.37,
+   "dx": 0.44,
+   "kdet": 0.94,
+   "kstrip": 1.39,
+   "s_off": -0.29,
+   "gate_fric": 0.15,
+   "ltilt": 0.3,
+   "tplay": 1.0
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 5.39,
+   "Flift": -9.37,
+   "torque": 178.37,
+   "dist": 0.63,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 1.4,
+   "hook": 0.0,
+   "Tdrum": 84.71,
+   "Fd": 0.0,
+   "roll": 1.33,
+   "ta": 0.0
+  },
+  "miss": [
+   3.91,
+   4.37
+  ],
+  "move": [
+   18.71,
+   19.81
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 941,
+   "mu": 0.44,
+   "rps": 1.46,
+   "dy": -0.95,
+   "dx": -0.76,
+   "kdet": 1.04,
+   "kstrip": 0.85,
+   "s_off": -0.05,
+   "gate_fric": 0.14,
+   "ltilt": -0.24,
+   "tplay": 0.34
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 19.18,
+   "Flift": -12.92,
+   "torque": 500.81,
+   "dist": 0.13,
+   "resid": 0.0,
+   "lagmax": 0.02,
+   "flexmax": 2.42,
+   "hook": 0.0,
+   "Tdrum": 261.14,
+   "Fd": 0.0,
+   "roll": 1.86,
+   "ta": 0.0
+  },
+  "miss": [
+   4.53,
+   4.53
+  ],
+  "move": [
+   19.64,
+   20.37
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 942,
+   "mu": 0.49,
+   "rps": 1.48,
+   "dy": -0.59,
+   "dx": 0.13,
+   "kdet": 0.76,
+   "kstrip": 0.76,
+   "s_off": 0.18,
+   "gate_fric": 0.38,
+   "ltilt": -0.11,
+   "tplay": 0.4
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 13.57,
+   "Flift": -15.81,
+   "torque": 392.42,
+   "dist": 0.2,
+   "resid": 0.0,
+   "lagmax": 0.12,
+   "flexmax": 2.36,
+   "hook": 0.0,
+   "Tdrum": 213.71,
+   "Fd": 0.0,
+   "roll": 1.14,
+   "ta": 0.0
+  },
+  "miss": [
+   4.08,
+   4.62
+  ],
+  "move": [
+   19.44,
+   20.18
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 943,
+   "mu": 0.32,
+   "rps": 0.4,
+   "dy": -1.28,
+   "dx": -0.22,
+   "kdet": 1.28,
+   "kstrip": 1.14,
+   "s_off": -0.1,
+   "gate_fric": 0.25,
+   "ltilt": 0.34,
+   "tplay": 0.33
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 8.57,
+   "Flift": -9.48,
+   "torque": 221.38,
+   "dist": 0.49,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 1.66,
+   "hook": 0.0,
+   "Tdrum": 107.94,
+   "Fd": 0.0,
+   "roll": 1.75,
+   "ta": 0.0
+  },
+  "miss": [
+   3.97,
+   4.68
+  ],
+  "move": [
+   18.75,
+   19.75
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 944,
+   "mu": 0.37,
+   "rps": 1.4,
+   "dy": -0.76,
+   "dx": -0.48,
+   "kdet": 0.81,
+   "kstrip": 0.73,
+   "s_off": 0.03,
+   "gate_fric": 0.26,
+   "ltilt": -0.15,
+   "tplay": 0.65
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 8.6,
+   "Flift": -14.36,
+   "torque": 326.15,
+   "dist": 0.23,
+   "resid": 0.0,
+   "lagmax": 0.03,
+   "flexmax": 2.49,
+   "hook": 0.0,
+   "Tdrum": 222.93,
+   "Fd": 0.0,
+   "roll": 1.02,
+   "ta": 0.0
+  },
+  "miss": [
+   4.05,
+   4.62
+  ],
+  "move": [
+   19.2,
+   20.76
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 945,
+   "mu": 0.34,
+   "rps": 0.64,
+   "dy": 1.0,
+   "dx": -0.94,
+   "kdet": 1.26,
+   "kstrip": 0.93,
+   "s_off": 0.08,
+   "gate_fric": 0.34,
+   "ltilt": -0.02,
+   "tplay": 0.72
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 7.73,
+   "Flift": -8.58,
+   "torque": 221.23,
+   "dist": 0.08,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.34,
+   "hook": 0.0,
+   "Tdrum": 187.39,
+   "Fd": 0.0,
+   "roll": 1.73,
+   "ta": 0.0
+  },
+  "miss": [
+   3.76,
+   4.09
+  ],
+  "move": [
+   18.3,
+   19.01
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 946,
+   "mu": 0.27,
+   "rps": 0.68,
+   "dy": -0.25,
+   "dx": -0.46,
+   "kdet": 0.82,
+   "kstrip": 0.82,
+   "s_off": -0.19,
+   "gate_fric": 0.16,
+   "ltilt": -0.42,
+   "tplay": 0.71
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 9.04,
+   "Flift": -10.03,
+   "torque": 233.26,
+   "dist": 0.5,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 1.95,
+   "hook": 0.0,
+   "Tdrum": 150.79,
+   "Fd": 0.0,
+   "roll": 1.22,
+   "ta": 0.0
+  },
+  "miss": [
+   4.54,
+   4.83
+  ],
+  "move": [
+   18.07,
+   20.01
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 947,
+   "mu": 0.54,
+   "rps": 1.16,
+   "dy": 0.1,
+   "dx": 0.46,
+   "kdet": 1.24,
+   "kstrip": 1.06,
+   "s_off": 0.22,
+   "gate_fric": 0.32,
+   "ltilt": -0.25,
+   "tplay": 0.32
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 18.41,
+   "Flift": -11.45,
+   "torque": 464.24,
+   "dist": 0.2,
+   "resid": 0.0,
+   "lagmax": 0.02,
+   "flexmax": 2.23,
+   "hook": 0.0,
+   "Tdrum": 215.79,
+   "Fd": 0.0,
+   "roll": 2.52,
+   "ta": 0.0
+  },
+  "miss": [
+   3.96,
+   4.84
+  ],
+  "move": [
+   19.51,
+   19.75
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 948,
+   "mu": 0.27,
+   "rps": 0.49,
+   "dy": -1.24,
+   "dx": 0.4,
+   "kdet": 1.36,
+   "kstrip": 1.28,
+   "s_off": -0.21,
+   "gate_fric": 0.34,
+   "ltilt": -0.02,
+   "tplay": 0.43
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 6.26,
+   "Flift": -9.99,
+   "torque": 223.83,
+   "dist": 0.28,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.19,
+   "hook": 0.0,
+   "Tdrum": 84.79,
+   "Fd": 0.0,
+   "roll": 1.08,
+   "ta": 0.0
+  },
+  "miss": [
+   3.84,
+   4.62
+  ],
+  "move": [
+   19.29,
+   19.81
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 949,
+   "mu": 0.37,
+   "rps": 0.42,
+   "dy": -0.17,
+   "dx": 0.38,
+   "kdet": 1.4,
+   "kstrip": 0.96,
+   "s_off": -0.07,
+   "gate_fric": 0.19,
+   "ltilt": -0.12,
+   "tplay": 0.85
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 9.05,
+   "Flift": -10.21,
+   "torque": 261.66,
+   "dist": 0.29,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.18,
+   "hook": 0.0,
+   "Tdrum": 179.32,
+   "Fd": 0.0,
+   "roll": 2.83,
+   "ta": 0.0
+  },
+  "miss": [
+   4.54,
+   4.7
+  ],
+  "move": [
+   17.71,
+   20.0
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 950,
+   "mu": 0.3,
+   "rps": 0.32,
+   "dy": -1.25,
+   "dx": -0.25,
+   "kdet": 1.24,
+   "kstrip": 1.29,
+   "s_off": 0.09,
+   "gate_fric": 0.21,
+   "ltilt": 0.44,
+   "tplay": 0.64
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 4.79,
+   "Flift": -8.88,
+   "torque": 184.23,
+   "dist": 0.08,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 1.62,
+   "hook": 0.0,
+   "Tdrum": 107.05,
+   "Fd": 0.0,
+   "roll": 1.93,
+   "ta": 0.0
+  },
+  "miss": [
+   3.87,
+   3.92
+  ],
+  "move": [
+   19.07,
+   19.8
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 951,
+   "mu": 0.54,
+   "rps": 1.14,
+   "dy": 1.13,
+   "dx": 0.43,
+   "kdet": 1.32,
+   "kstrip": 0.97,
+   "s_off": 0.04,
+   "gate_fric": 0.12,
+   "ltilt": 0.46,
+   "tplay": 0.57
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 19.12,
+   "Flift": -14.61,
+   "torque": 501.78,
+   "dist": 0.16,
+   "resid": 0.0,
+   "lagmax": 0.02,
+   "flexmax": 2.4,
+   "hook": 0.0,
+   "Tdrum": 314.51,
+   "Fd": 0.0,
+   "roll": 0.84,
+   "ta": 0.0
+  },
+  "miss": [
+   4.6,
+   4.96
+  ],
+  "move": [
+   18.66,
+   19.75
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 952,
+   "mu": 0.21,
+   "rps": 0.5,
+   "dy": -0.58,
+   "dx": 0.15,
+   "kdet": 1.27,
+   "kstrip": 1.38,
+   "s_off": -0.02,
+   "gate_fric": 0.14,
+   "ltilt": 0.42,
+   "tplay": 0.55
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 6.24,
+   "Flift": -10.29,
+   "torque": 223.36,
+   "dist": 0.45,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 1.8,
+   "hook": 0.0,
+   "Tdrum": 81.02,
+   "Fd": 0.0,
+   "roll": 2.53,
+   "ta": 0.0
+  },
+  "miss": [
+   4.32,
+   4.61
+  ],
+  "move": [
+   18.63,
+   19.17
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 953,
+   "mu": 0.5,
+   "rps": 0.32,
+   "dy": 0.53,
+   "dx": 0.36,
+   "kdet": 1.19,
+   "kstrip": 1.29,
+   "s_off": 0.27,
+   "gate_fric": 0.18,
+   "ltilt": -0.19,
+   "tplay": 0.53
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 8.14,
+   "Flift": -11.72,
+   "torque": 218.62,
+   "dist": 0.0,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 1.71,
+   "hook": 0.0,
+   "Tdrum": 196.22,
+   "Fd": 0.0,
+   "roll": 2.78,
+   "ta": 0.0
+  },
+  "miss": null,
+  "move": [
+   18.32,
+   19.17
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 954,
+   "mu": 0.31,
+   "rps": 1.45,
+   "dy": 1.11,
+   "dx": 0.05,
+   "kdet": 0.91,
+   "kstrip": 1.15,
+   "s_off": 0.2,
+   "gate_fric": 0.12,
+   "ltilt": 0.16,
+   "tplay": 0.67
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 3.2,
+   "Flift": -13.47,
+   "torque": 332.57,
+   "dist": 0.33,
+   "resid": 0.0,
+   "lagmax": 0.04,
+   "flexmax": 2.43,
+   "hook": 0.0,
+   "Tdrum": 332.57,
+   "Fd": 0.0,
+   "roll": 1.0,
+   "ta": 0.0
+  },
+  "miss": [
+   4.72,
+   4.72
+  ],
+  "move": [
+   19.12,
+   19.92
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 955,
+   "mu": 0.23,
+   "rps": 0.68,
+   "dy": -1.31,
+   "dx": 0.2,
+   "kdet": 1.29,
+   "kstrip": 0.98,
+   "s_off": 0.06,
+   "gate_fric": 0.23,
+   "ltilt": -0.22,
+   "tplay": 0.36
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 9.87,
+   "Flift": -10.74,
+   "torque": 310.45,
+   "dist": 0.26,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.31,
+   "hook": 0.0,
+   "Tdrum": 101.18,
+   "Fd": 0.0,
+   "roll": 2.34,
+   "ta": 0.0
+  },
+  "miss": [
+   3.7,
+   4.77
+  ],
+  "move": [
+   18.85,
+   19.4
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 956,
+   "mu": 0.26,
+   "rps": 0.6,
+   "dy": -0.23,
+   "dx": 0.48,
+   "kdet": 1.09,
+   "kstrip": 0.83,
+   "s_off": -0.12,
+   "gate_fric": 0.32,
+   "ltilt": -0.46,
+   "tplay": 0.5
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 8.12,
+   "Flift": -6.64,
+   "torque": 210.35,
+   "dist": 0.06,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.01,
+   "hook": 0.0,
+   "Tdrum": 103.25,
+   "Fd": 0.0,
+   "roll": 0.62,
+   "ta": 0.0
+  },
+  "miss": [
+   3.59,
+   4.0
+  ],
+  "move": [
+   19.24,
+   19.24
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 957,
+   "mu": 0.36,
+   "rps": 0.45,
+   "dy": -0.09,
+   "dx": -0.04,
+   "kdet": 1.14,
+   "kstrip": 1.05,
+   "s_off": -0.3,
+   "gate_fric": 0.3,
+   "ltilt": 0.02,
+   "tplay": 0.74
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 8.95,
+   "Flift": -10.23,
+   "torque": 267.32,
+   "dist": 0.34,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 1.92,
+   "hook": 0.0,
+   "Tdrum": 155.18,
+   "Fd": 0.0,
+   "roll": 2.88,
+   "ta": 0.0
+  },
+  "miss": [
+   3.74,
+   4.77
+  ],
+  "move": [
+   18.1,
+   19.8
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 958,
+   "mu": 0.48,
+   "rps": 1.19,
+   "dy": -0.23,
+   "dx": -0.43,
+   "kdet": 0.9,
+   "kstrip": 1.16,
+   "s_off": 0.24,
+   "gate_fric": 0.22,
+   "ltilt": -0.12,
+   "tplay": 0.77
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 19.32,
+   "Flift": -11.95,
+   "torque": 486.5,
+   "dist": 0.15,
+   "resid": 0.0,
+   "lagmax": 0.07,
+   "flexmax": 2.5,
+   "hook": 0.0,
+   "Tdrum": 211.57,
+   "Fd": 0.0,
+   "roll": 1.79,
+   "ta": 0.0
+  },
+  "miss": [
+   4.0,
+   4.03
+  ],
+  "move": [
+   19.4,
+   20.81
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 959,
+   "mu": 0.26,
+   "rps": 0.67,
+   "dy": 0.12,
+   "dx": -0.33,
+   "kdet": 1.36,
+   "kstrip": 1.04,
+   "s_off": 0.27,
+   "gate_fric": 0.21,
+   "ltilt": -0.3,
+   "tplay": 0.38
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 9.78,
+   "Flift": -9.74,
+   "torque": 243.11,
+   "dist": 0.22,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.26,
+   "hook": 0.0,
+   "Tdrum": 108.26,
+   "Fd": 0.0,
+   "roll": 1.75,
+   "ta": 0.0
+  },
+  "miss": [
+   3.96,
+   4.84
+  ],
+  "move": [
+   18.95,
+   19.35
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 960,
+   "mu": 0.51,
+   "rps": 0.52,
+   "dy": -0.41,
+   "dx": 0.13,
+   "kdet": 0.91,
+   "kstrip": 0.89,
+   "s_off": -0.02,
+   "gate_fric": 0.2,
+   "ltilt": 0.25,
+   "tplay": 0.52
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 9.92,
+   "Flift": -12.84,
+   "torque": 268.19,
+   "dist": 0.18,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 1.8,
+   "hook": 0.0,
+   "Tdrum": 154.68,
+   "Fd": 0.0,
+   "roll": 2.88,
+   "ta": 0.0
+  },
+  "miss": [
+   3.65,
+   4.5
+  ],
+  "move": [
+   18.59,
+   19.17
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 961,
+   "mu": 0.57,
+   "rps": 0.36,
+   "dy": 0.78,
+   "dx": 0.92,
+   "kdet": 0.72,
+   "kstrip": 0.88,
+   "s_off": 0.0,
+   "gate_fric": 0.25,
+   "ltilt": -0.09,
+   "tplay": 0.57
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 6.44,
+   "Flift": -8.95,
+   "torque": 174.32,
+   "dist": 0.69,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.19,
+   "hook": 0.0,
+   "Tdrum": 0.0,
+   "Fd": 0.0,
+   "roll": 1.02,
+   "ta": 0.0
+  },
+  "miss": [
+   3.76,
+   4.84
+  ],
+  "move": null
+ },
+ {
+  "cfg": {
+   "seed": 962,
+   "mu": 0.37,
+   "rps": 0.96,
+   "dy": -0.21,
+   "dx": -0.53,
+   "kdet": 1.02,
+   "kstrip": 1.19,
+   "s_off": -0.2,
+   "gate_fric": 0.3,
+   "ltilt": 0.08,
+   "tplay": 0.38
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 15.97,
+   "Flift": -8.4,
+   "torque": 426.03,
+   "dist": 0.22,
+   "resid": 0.0,
+   "lagmax": 0.02,
+   "flexmax": 2.3,
+   "hook": 0.0,
+   "Tdrum": 125.86,
+   "Fd": 0.0,
+   "roll": 1.4,
+   "ta": 0.0
+  },
+  "miss": [
+   3.69,
+   4.79
+  ],
+  "move": [
+   19.37,
+   19.57
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 963,
+   "mu": 0.38,
+   "rps": 1.25,
+   "dy": 0.82,
+   "dx": 0.13,
+   "kdet": 0.88,
+   "kstrip": 1.32,
+   "s_off": -0.28,
+   "gate_fric": 0.32,
+   "ltilt": -0.04,
+   "tplay": 0.43
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 16.91,
+   "Flift": -10.91,
+   "torque": 447.29,
+   "dist": 0.23,
+   "resid": 0.0,
+   "lagmax": 0.03,
+   "flexmax": 2.26,
+   "hook": 0.0,
+   "Tdrum": 207.9,
+   "Fd": 0.0,
+   "roll": 2.02,
+   "ta": 0.0
+  },
+  "miss": [
+   4.09,
+   4.9
+  ],
+  "move": [
+   19.33,
+   19.64
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 964,
+   "mu": 0.64,
+   "rps": 0.33,
+   "dy": 0.55,
+   "dx": 0.92,
+   "kdet": 0.88,
+   "kstrip": 1.03,
+   "s_off": 0.16,
+   "gate_fric": 0.13,
+   "ltilt": -0.41,
+   "tplay": 0.56
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 8.38,
+   "Flift": -11.77,
+   "torque": 258.23,
+   "dist": 0.36,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 1.93,
+   "hook": 0.0,
+   "Tdrum": 164.91,
+   "Fd": 0.0,
+   "roll": 1.25,
+   "ta": 0.0
+  },
+  "miss": [
+   4.04,
+   4.76
+  ],
+  "move": [
+   18.26,
+   19.8
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 965,
+   "mu": 0.55,
+   "rps": 1.47,
+   "dy": 0.21,
+   "dx": 0.33,
+   "kdet": 0.79,
+   "kstrip": 1.38,
+   "s_off": -0.26,
+   "gate_fric": 0.15,
+   "ltilt": -0.0,
+   "tplay": 0.87
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 24.58,
+   "Flift": -10.82,
+   "torque": 615.32,
+   "dist": 0.16,
+   "resid": 0.0,
+   "lagmax": 0.09,
+   "flexmax": 1.94,
+   "hook": 0.0,
+   "Tdrum": 317.27,
+   "Fd": 0.0,
+   "roll": 1.84,
+   "ta": 0.0
+  },
+  "miss": [
+   3.98,
+   4.06
+  ],
+  "move": [
+   19.92,
+   21.3
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 966,
+   "mu": 0.39,
+   "rps": 0.8,
+   "dy": -0.44,
+   "dx": -0.24,
+   "kdet": 1.06,
+   "kstrip": 0.81,
+   "s_off": -0.03,
+   "gate_fric": 0.25,
+   "ltilt": 0.45,
+   "tplay": 0.71
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 11.56,
+   "Flift": -11.63,
+   "torque": 318.67,
+   "dist": 0.26,
+   "resid": 0.0,
+   "lagmax": 0.02,
+   "flexmax": 2.48,
+   "hook": 0.0,
+   "Tdrum": 190.87,
+   "Fd": 0.0,
+   "roll": 1.93,
+   "ta": 0.0
+  },
+  "miss": [
+   4.12,
+   4.5
+  ],
+  "move": [
+   18.52,
+   20.04
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 967,
+   "mu": 0.34,
+   "rps": 0.8,
+   "dy": 1.01,
+   "dx": 0.78,
+   "kdet": 0.98,
+   "kstrip": 1.29,
+   "s_off": -0.07,
+   "gate_fric": 0.34,
+   "ltilt": -0.24,
+   "tplay": 0.48
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 11.67,
+   "Flift": -9.1,
+   "torque": 325.21,
+   "dist": 0.34,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.08,
+   "hook": 0.0,
+   "Tdrum": 155.83,
+   "Fd": 0.0,
+   "roll": 1.1,
+   "ta": 0.0
+  },
+  "miss": [
+   3.6,
+   4.63
+  ],
+  "move": [
+   18.86,
+   20.42
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 968,
+   "mu": 0.51,
+   "rps": 1.35,
+   "dy": 1.23,
+   "dx": 0.72,
+   "kdet": 1.16,
+   "kstrip": 0.74,
+   "s_off": 0.05,
+   "gate_fric": 0.11,
+   "ltilt": -0.28,
+   "tplay": 0.61
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 24.39,
+   "Flift": -13.95,
+   "torque": 673.18,
+   "dist": 0.12,
+   "resid": 0.0,
+   "lagmax": 0.03,
+   "flexmax": 2.38,
+   "hook": 0.0,
+   "Tdrum": 220.02,
+   "Fd": 0.0,
+   "roll": 1.04,
+   "ta": 0.0
+  },
+  "miss": [
+   4.11,
+   4.55
+  ],
+  "move": [
+   19.96,
+   20.25
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 969,
+   "mu": 0.62,
+   "rps": 0.32,
+   "dy": -0.99,
+   "dx": 0.08,
+   "kdet": 0.77,
+   "kstrip": 1.28,
+   "s_off": -0.18,
+   "gate_fric": 0.27,
+   "ltilt": 0.3,
+   "tplay": 0.34
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 7.6,
+   "Flift": -10.6,
+   "torque": 239.48,
+   "dist": 0.33,
+   "resid": 0.0,
+   "lagmax": 0.0,
+   "flexmax": 2.52,
+   "hook": 0.0,
+   "Tdrum": 211.4,
+   "Fd": 0.0,
+   "roll": 3.46,
+   "ta": 0.0
+  },
+  "miss": [
+   3.89,
+   4.66
+  ],
+  "move": [
+   18.9,
+   19.35
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 970,
+   "mu": 0.24,
+   "rps": 1.32,
+   "dy": 0.24,
+   "dx": 0.78,
+   "kdet": 1.15,
+   "kstrip": 1.32,
+   "s_off": -0.26,
+   "gate_fric": 0.29,
+   "ltilt": -0.0,
+   "tplay": 0.69
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 15.41,
+   "Flift": -12.19,
+   "torque": 400.68,
+   "dist": 0.32,
+   "resid": 0.0,
+   "lagmax": 0.05,
+   "flexmax": 2.34,
+   "hook": 0.0,
+   "Tdrum": 344.95,
+   "Fd": 0.0,
+   "roll": 1.27,
+   "ta": 0.0
+  },
+  "miss": [
+   4.5,
+   4.87
+  ],
+  "move": [
+   19.3,
+   20.38
+  ]
+ },
+ {
+  "cfg": {
+   "seed": 971,
+   "mu": 0.52,
+   "rps": 0.64,
+   "dy": -1.22,
+   "dx": 0.53,
+   "kdet": 1.24,
+   "kstrip": 0.92,
+   "s_off": 0.1,
+   "gate_fric": 0.25,
+   "ltilt": -0.28,
+   "tplay": 0.77
+  },
+  "prog": "rand",
+  "turns": 8,
+  "bad": [],
+  "stat": {
+   "Fpush": 11.83,
+   "Flift": -11.7,
+   "torque": 302.32,
+   "dist": 0.11,
+   "resid": 0.0,
+   "lagmax": 0.01,
+   "flexmax": 2.72,
+   "hook": 0.0,
+   "Tdrum": 215.04,
+   "Fd": 0.0,
+   "roll": 2.71,
+   "ta": 0.0
+  },
+  "miss": [
+   4.55,
+   4.55
+  ],
+  "move": [
+   18.08,
+   20.02
+  ]
+ }
+]
