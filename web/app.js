@@ -1,6 +1,6 @@
 'use strict';
 {
-const $=i=>document.getElementById(i),K=KIN,C=MODEL.C,NB=C.NBAR,mul=K.mul,ease=u=>{u=K.clamp(u,0,1);return u*u*(3-2*u)};
+const $=i=>document.getElementById(i),K=KIN,C=MODEL.C,NB=C.NBAR,mul=K.mul,ease=u=>{u=K.clamp(u,0,1);return u*u*(3-2*u)},many=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
 const HEX=['#efe6cf','#ffc91f','#2456e6','#e63b16','#33312d'],STEEL='#aab2bd',LBL={S1:'S1',S2:'S2',T:'tape',M:'M',B:'bell'};
 const cv=$('cv');let view,INST=[],KEYS=[],ALL=[],PM={},SM={};
 /* ------------------------------------------------ parts */
@@ -48,7 +48,7 @@ function panel(){const t=run.t,p=run.p,wr=t.match&&phi>110;$('tape').querySelect
  for(const[i,k]of[[1,'S1'],[2,'S2']]){const q=t[k];$('s'+i).innerHTML=`State ${k}<b>${TXT[K.SYM[wr&&q[1]!=null?q[1]:q[0]]]}</b>`}
  $('pn').textContent=p.name;$('pt').textContent=p.text;const show=phi>40;if($('rules').childElementCount!==p.rules.length||$('rules').dataset.p!==p.id){$('rules').dataset.p=p.id;$('rules').innerHTML=p.rules.map((r,i)=>`<li><b>${i+1}</b><span>${chips(r)}</span></li>`).join('')}
  [...$('rules').children].forEach((li,i)=>{const on=i===t.rule;li.toggleAttribute('aria-current',on);if(on)li.setAttribute('aria-current','true');li.dataset.r=on&&show?(t.match?'y':'n'):'';const s=chips(p.rules[i],on&&show?t.fit:null);if(li._s!==s){li._s=s;li.lastChild.innerHTML=s}});
- $('res').textContent=run.halt&&phi<1?(run.rang?'Finished: the bell rang. ':'Stopped. ')+`${run.steps} steps in ${run.n} turns.`:`Turn ${run.n+1}, ${run.steps} steps so far.`}
+ $('res').textContent=run.halt&&phi<1?(run.rang?'Finished: the bell rang. ':'Stopped. ')+`${many(run.steps,'step')} in ${many(run.n,'turn')}.`:`Turn ${run.n+1}, ${many(run.steps,'step')} so far.`}
 let lastCap='';
 function hud(){if(mode==='run'){const c=caption(run.t,phi);if(c!==lastCap)$('now').textContent=lastCap=c;const P=[[0,118],[118,216],[216,360]];document.querySelectorAll('#phase i').forEach((e,i)=>{const u=K.clamp((phi-P[i][0])/(P[i][1]-P[i][0]),0,1);e.style.width=u*100+'%';e.toggleAttribute('data-on',u>.25)});const f=phi>40?1:0,g=phi>110?1:0,k=run.n+'/'+f+g+(phi<1);if(k!==phase){phase=k;panel()}}
  $('dial').setAttribute('aria-valuenow',Math.round(phi));$('arm').setAttribute('transform',`rotate(${phi})`)}

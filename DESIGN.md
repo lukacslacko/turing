@@ -111,7 +111,7 @@ Some of these tests ran just before the last small changes, which only added roo
 | All parts against all others through full turns | `sim/sweep.py` | 270 positions, six kinds of turns | only the contacts that should be there |
 | Every key pair on every lever position, off their place | `sim/keys2d.py` | 3,024 strokes | no wrong match |
 | Tape drive with outlines ±0.1 mm | `sim/starphys.py` | 1,080 | no jam |
-| Belt wheel with outlines ±0.1 mm | `sim/genevaphys.py`, `sim/genevareal.py` | 1,344 | no jam. At +0.14 mm it is the first part to fail |
+| Belt wheel with outlines ±0.1 mm | `sim/genevareal.py`, `sim/genevafat.py` | 1,344 | no jam. At +0.14 mm it is the first part to fail |
 | Bars thrown into full tilt twice in every stroke | `sim/rollset.py` | 256 turns | no fault |
 | Belt fed into the drum by hand | `sim/threadin.py` | 19 | the drum always takes it |
 | Does every part get to its place? | `cad/steps.py check` | 68 moves | all paths free |
